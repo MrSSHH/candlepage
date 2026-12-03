@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-20",
+  "version": "3.22.85",
+  "title": {
+    "en": "Short headline for this release",
+    "he": "כותרת קצרה לגרסה הזו"
+  },
+  "items": {
+    "en": [
+      "What changed, in plain words a reader would understand.",
+      "Another change."
+    ],
+    "he": [
+      "מה השתנה, במילים פשוטות שכל קורא יבין.",
+      "שינוי נוסף."
+    ]
+  }
+}
