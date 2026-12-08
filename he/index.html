@@ -291,12 +291,13 @@ dialog.lb::backdrop{background:rgba(8,6,4,.92)}
 
   <main>
     <div class="hero">
-      <p class="eyebrow">מצב כהה ל-PDF בכרום</p>
+      <p class="eyebrow">מצב כהה ל-PDF ב-Chrome וב-Edge</p>
       <h1>PDF כהה. התמונות נשארות בצבעים שלהן.</h1>
       <p class="lede"
         >רוב הכלים למצב כהה הופכים כל פיקסל, ולכן תמונות ותרשימים נראים כמו נגטיב. Candlepage מחשיך את הדף, שומר על התמונות אמיתיות, מוצא PDF בדפי אינטרנט וקורא ספרים סרוקים בלי אינטרנט, כדי שתוכלו ללמוד בשתיים בלילה בלי לכווץ את העיניים.</p>
       <div class="cta">
-        <a class="btn" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">הוספה ל-Chrome</a>
+        <a class="btn" data-store="chrome" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">הוספה ל-Chrome</a>
+        <a class="btn ghost" data-store="edge" href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">הוספה ל-Edge</a>
         <a class="btn ghost" href="https://ko-fi.com/benm">תמיכה בפרויקט</a>
       </div>
     </div>
@@ -492,7 +493,8 @@ dialog.lb::backdrop{background:rgba(8,6,4,.92)}
         <h2 style="margin-bottom:12px">לקרוא בנוחות כבר הלילה</h2>
         <p>Candlepage הוא פרויקט של אדם אחד. מצאתם באג או יש לכם רעיון? אני קורא כל הודעה.</p>
         <div class="cta">
-          <a class="btn" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">הוספה ל-Chrome</a>
+          <a class="btn" data-store="chrome" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">הוספה ל-Chrome</a>
+        <a class="btn ghost" data-store="edge" href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">הוספה ל-Edge</a>
         </div>
         <p class="mail"><span>דיווח על באגים:</span> <code dir="ltr">ben.meitav.work@gmail.com</code></p>
       </div>
@@ -803,5 +805,6 @@ window.CP_BASE="../";
 })();
 </script>
 
+<script>/* in Edge, the Edge store button comes first */(function(){if(!/\bEdg\//.test(navigator.userAgent))return;document.querySelectorAll(".cta").forEach(function(c){var e=c.querySelector("a[data-store=edge]"),g=c.querySelector("a[data-store=chrome]");if(!e||!g)return;e.classList.remove("ghost");g.classList.add("ghost");c.insertBefore(e,g)})})();</script>
 </body>
 </html>
