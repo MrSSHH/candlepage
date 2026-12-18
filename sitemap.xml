@@ -24,4 +24,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/pdf-dark-mode/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/pdf-dark-mode/"/>
   </url>
+  <url><loc>https://mrsshh.github.io/candlepage/whats-new/</loc><lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/whats-new/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/whats-new/</loc><lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/whats-new/"/>
+  </url>
 </urlset>

@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What&#x27;s new in Candlepage: PDF Dark Mode</title>
+<meta name="description" content="Every change in Candlepage, the PDF dark mode extension for Chrome and Edge, newest first: fixes, new tools and better colours.">
+<link rel="canonical" href="https://mrsshh.github.io/candlepage/whats-new/">
+<link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/whats-new/">
+<link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/whats-new/">
+<link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/whats-new/">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What&#x27;s new in Candlepage">
+<meta property="og:description" content="Every change in Candlepage, the PDF dark mode extension for Chrome and Edge, newest first: fixes, new tools and better colours.">
+<meta property="og:url" content="https://mrsshh.github.io/candlepage/whats-new/">
+<meta property="og:image" content="https://mrsshh.github.io/candlepage/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://mrsshh.github.io/candlepage/whats-new/#page", "url": "https://mrsshh.github.io/candlepage/whats-new/", "name": "What's new in Candlepage", "description": "Every change in Candlepage, the PDF dark mode extension for Chrome and Edge, newest first: fixes, new tools and better colours.", "inLanguage": "en", "dateModified": "2026-12-18", "about": {"@type": "SoftwareApplication", "name": "Candlepage: PDF Dark Mode", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Edge", "softwareVersion": "3.22.91", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Candlepage", "item": "https://mrsshh.github.io/candlepage/"}, {"@type": "ListItem", "position": 2, "name": "What's new in Candlepage", "item": "https://mrsshh.github.io/candlepage/whats-new/"}]}]}</script>
+<style>
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#b86f06;--ink:#fff;--soft:rgba(184,111,6,.1)}
+@media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--soft:rgba(242,167,59,.12)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}
+main{max-width:760px;margin:0 auto;padding:28px 0 64px}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:12px}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav .lang{color:var(--amber);font-weight:500}
+.crumb{font-size:14px;color:var(--muted);margin:22px 0 0}.crumb a{color:var(--muted)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:10px 0 14px;letter-spacing:-.02em}
+a{color:var(--amber)}
+.lead{font-size:19px;color:var(--fg);opacity:.85;margin:0 0 8px}
+.meta{font-size:14px;color:var(--muted);margin:0 0 20px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.cta a{display:inline-block;padding:9px 16px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--fg);background:var(--card)}
+.cta a.main{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.find{display:block;margin:0 0 8px;font-size:14px;color:var(--muted)}
+.find input{display:block;width:100%;margin-top:6px;padding:10px 14px;font:inherit;font-size:16px;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px}
+.find input:focus{outline:2px solid var(--amber);outline-offset:1px}
+.rel{border-top:1px solid var(--line);padding:18px 0 6px}
+.rel h2{display:flex;align-items:center;gap:10px;font-size:20px;line-height:1.3;margin:0 0 6px;scroll-margin-top:12px}
+.rel h2 a{color:var(--fg);text-decoration:none}.rel h2 a:hover{text-decoration:underline}
+.badge{font-size:12px;font-weight:650;padding:2px 9px;border-radius:999px;background:var(--soft);color:var(--amber)}
+.rel ul{margin:0 0 10px;padding-inline-start:22px}
+.rel li{color:var(--muted);margin:6px 0}
+details.older{margin-top:10px;border-top:1px solid var(--line)}
+details.older>summary{cursor:pointer;padding:16px 0;font-weight:650;color:var(--fg)}
+.empty{display:none;color:var(--muted);padding:18px 0}
+mark{background:var(--soft);color:var(--fg);border-radius:3px;padding:0 1px}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body><main>
+<nav><a href="../">Candlepage</a><a class="lang" href="../he/whats-new/" hreflang="he" lang="he">עברית</a></nav>
+<div class="crumb"><a href="../">Candlepage</a> › What&#x27;s new in Candlepage</div>
+<h1>What&#x27;s new in Candlepage</h1>
+<p class="lead">Every change to the extension, newest first, in the same words you see in Candlepage&#x27;s own What&#x27;s new window.</p>
+<p class="meta">Updated <time datetime="2026-12-18">18 December 2026</time> · Latest: <bdi dir="ltr">3.22.91</bdi> · 131 versions, 222 changes</p>
+<div class="cta"><a class="main" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">Add to Chrome</a><a href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">Add to Edge</a></div>
+<label class="find">Search the changes<input id="q" type="search" placeholder="For example: scanned, Hebrew, links" autocomplete="off"></label>
+<p class="empty" role="status">No change matches that search.</p>
+<section class="rel"><h2 id="v3-22-91"><a href="#v3-22-91">Version <bdi dir="ltr">3.22.91</bdi></a> <span class="badge">Latest</span></h2>
+<ul>
+<li>Fixed an error that could happen when a PDF sat open for a while: the viewer tidied up memory while one of Candlepage&#x27;s own tools (the colour check, snip, text recognition) was still drawing a page. It now waits until the drawing is done.</li>
+<li>When a website answers with its sign-in page instead of the PDF (for example a course site after you were signed out), Candlepage now says so and offers a Go to sign-in button.</li>
+<li>Fixed PDFs from slow websites being given up on after 10 seconds while they were still arriving.</li>
+<li>The picture-colours question now has a real preview: a light program window and a photo, drawn by the colour engine itself. Pick Off, Auto or All and the preview fades to exactly what it does.</li>
+<li>The Back to page chip now flips: after you go back, it offers to go again to where you were, so you can switch between an exercise and its answer. It also appears after clicking a link, the outline or a thumbnail, and it goes away by itself once you move on.</li>
+<li>PDFs whose page labels are names instead of numbers (AutoCAD drawings label their page &quot;[1] Model&quot;) now show plain page numbers in the page box.</li>
+<li>The More tools button now has a toolbox icon, so it is clear it holds extra tools.</li>
+<li>Easier to find: the small tab that hides the top bar now says Hide bar when you point at it, comes back clearly when you move the mouse to the top edge, and is also in the right-click menu (View) and in Features and settings. A one-time tip points to it while you read.</li>
+<li>Typing a page that is not in the PDF now does something useful: a number past the end goes to the last page, 0 goes to the first, and anything else says there is no such page, instead of quietly putting the old number back.</li>
+<li>PDFs from websites behind a bot check (the &quot;Just a moment&quot; kind) no longer flash up in Chrome&#x27;s own viewer first, open faster the next time, and stay in Candlepage when you reload the tab.</li>
+<li>Dark slides now stay dark as printed: a deep green or navy slide was sometimes turned pale mint, because a dark background drawn as a plain rectangle was taken for a coloured slide. Its gradients, shapes and logos now keep their printed colours too.</li>
+<li>A faint tinted box on a page (a 5% wash behind a quote) no longer leaves all the text after it dark and hard to read.</li>
+<li>Pages printed on a mid-grey background with white text are kept as printed, instead of turning light grey with the white text on top.</li>
+<li>Two white cards side by side on a dark slide now both turn dark; before, the second one stayed white.</li>
+<li>Scanned pages printed on a page template that fades from white to grey (a course handout) now turn dark; before, the whole page stayed light.</li>
+<li>Links in pure blue can now be read in dark mode, and pointing at a link shows a soft blue highlight instead of a yellow box that hid the text.</li>
+<li>When a PDF link has stopped working and the website sends it to one of its pages instead, Candlepage now says so, with a button to open that page, instead of showing the viewer and then jumping to the site.</li>
+<li>Find the chapters (OCR) in the outline panel is now a quiet row in the style of the panel, shows that it is working, and says so when a PDF has no table of contents. Short scanned PDFs are no longer called a scanned book.</li>
+<li>Fixed the Hide bar / Show bar tab staying open on screen after it was used.</li>
+<li>With Picture colours set to All, a picture that is the whole page (a scanned page, or a page template the text is printed on) now turns dark like the rest of the page. All still keeps the pictures inside a page as printed; before, such a page stayed completely light.</li>
+<li>Pages printed on a template that fades from white to grey now turn into one smooth dark page, without a hard, ragged edge where the white ends, and the stripes of a coloured banner (a flag) no longer show pale squares.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-90"><a href="#v3-22-90">Version <bdi dir="ltr">3.22.90</bdi></a></h2>
+<ul>
+<li>In Auto, a screenshot laid over a photo (like a phone app with a blurred photo behind it) stays exactly as printed, instead of being partly darkened with blocky patches.</li>
+<li>A dark title tab with light lettering on it (like the side tab of Open University books) now keeps its printed colours in dark mode, in every picture mode: it no longer turns pale grey with dark letters.</li>
+<li>A new What&#x27;s new. After an update the popup shows a one-line note, Candlepage updated to …, with a What&#x27;s new button. The changes open as a card over the PDF you are reading, or on a page of their own when no PDF is open. The newest changes come first and earlier versions fold underneath.</li>
+<li>After an update the toolbar icon hops once to say there is something new, instead of hopping again and again until the popup was opened.</li>
+<li>The &quot;Opening PDF…&quot; card disappears as soon as the first page shows, instead of staying on top of it for a few seconds while the page finishes drawing.</li>
+<li>Colour emoji keep their real colours on the dark page. Emoji that were printed slightly see-through no longer look dimmed or darkened.</li>
+<li>In Auto, small screenshots of programs look clean: no more blotchy squares round icons, and words under a yellow highlighter stay dark and readable.</li>
+<li>Auto works out pictures up to three times faster.</li>
+<li>The right-click menu keeps its full size after you move the window to another screen, instead of shrinking into a small box with a scroll bar.</li>
+<li>The NEW badge on the icon now shows on every tab after an update. Before, any tab that had loaded a page covered it with ON.</li>
+<li>In the popup, failure reports and usage counts are now two short rows that show On or Off. Click a row to open its switch and details.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-89"><a href="#v3-22-89">Version <bdi dir="ltr">3.22.89</bdi></a></h2>
+<ul>
+<li>Problem reports (only if you turned them on) are more useful: a colour note now says which rule handled each picture on the page, an error in Candlepage itself says where in its code it happened, and a PDF that had to be opened through the website says whether it finally opened, failed, never answered, or the tab was closed.</li>
+<li>The question about anonymous reports now comes after you have opened a few PDFs, not on the first one.</li>
+<li>The search box&#x27;s little arrow is now part of the box itself (same colour and edge, in light and dark) and points exactly at the search button.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-88"><a href="#v3-22-88">Version <bdi dir="ltr">3.22.88</bdi></a></h2>
+<ul>
+<li>Auto picture mode keeps photos inside screenshots, slides and documents whole and exactly as printed: no more darkened blocks, pale patches or dotted edges around a photo set into a page.</li>
+<li>Features and settings is compact: a smaller search box, and each group (Pictures, Pages, Scanned books…) folds open with a click and remembers what you left open. Searching opens the groups that match.</li>
+<li>Help fix this colour problem now only sends your report. Afterwards it asks whether to change the picture colours for this PDF only, and changes nothing unless you say yes (with Undo).</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-87"><a href="#v3-22-87">Version <bdi dir="ltr">3.22.87</bdi></a></h2>
+<ul>
+<li>Auto picture mode is much smoother on big PDFs: pictures are now worked out in the background, so scrolling no longer freezes while a page with photos or scans is drawn.</li>
+<li>Less work on the processor overall: picture analysis is faster, and your reading position is saved less often while you scroll.</li>
+<li>If you share anonymous usage counts, they now also say how fast pages appear and whether something went wrong, so slow or broken spots can be found. Automatic colour notes are sent only when a real problem is found.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-86"><a href="#v3-22-86">Version <bdi dir="ltr">3.22.86</bdi></a></h2>
+<ul>
+<li>PDF Radar: when the icon shows that PDFs were found on a page, the extension window now lists them. The count also updates when a page changes without reloading.</li>
+<li>When reading a scanned book finds its chapters, the side panel now opens on the outline by itself.</li>
+<li>If you send anonymous failure reports, they now say what kind of error happened and whether a hand-off to the page worked, so problems can be fixed faster.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-85"><a href="#v3-22-85">Version <bdi dir="ltr">3.22.85</bdi></a></h2>
+<ul>
+<li>When a website does not answer Candlepage&#x27;s own download (for example some school sites behind a sign-in), the PDF is now fetched through the page itself and opens in dark mode, instead of showing an error.</li>
+<li>The &quot;Help improve Candlepage&quot; question now asks about failure reports and daily usage counts together, and says so clearly. Each one can still be turned on or off in the extension window.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-84"><a href="#v3-22-84">Version <bdi dir="ltr">3.22.84</bdi></a></h2>
+<ul>
+<li>Selecting text with the mouse now follows the reading order in Hebrew and other right-to-left PDFs: dragging from one line to the next selects the rest of the first line and the start of the next, instead of cutting the line in half.</li>
+<li>Copied Hebrew text keeps its word order and its brackets the right way round.</li>
+<li>Dragging across formulas no longer jumps or drops symbols, and starting a drag in the space between words picks the nearest word.</li>
+<li>The selection is drawn as one clean bar per line, without dark overlaps.</li>
+<li>Fixed text that could be doubled after changing the zoom while a page was still loading.</li>
+<li>Calculate, Graph and Add formula moved from the bar that popped up over a selection to the right-click menu: select a formula, then right-click it.</li>
+<li>A cleaner, roomier search bar (Ctrl+F), and it now opens in narrow windows too.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-83"><a href="#v3-22-83">Version <bdi dir="ltr">3.22.83</bdi></a></h2>
+<ul>
+<li>The document outline now follows you as you scroll: the section you are reading is highlighted and the list scrolls to keep it in view. If a chapter is folded, the chapter itself is highlighted instead of being unfolded, and the list stays still while your pointer is on it.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-82"><a href="#v3-22-82">Version <bdi dir="ltr">3.22.82</bdi></a></h2>
+<ul>
+<li>The hide-toolbar tab is now a thin line under the toolbar. Point at it and it slides down with its arrow, so it stays out of the way while you read.</li>
+</ul></section>
+<details class="older"><summary>Earlier versions (<bdi dir="ltr">3.22.81</bdi> – <bdi dir="ltr">3.11.7</bdi>)</summary>
+<section class="rel"><h2 id="v3-22-81"><a href="#v3-22-81">Version <bdi dir="ltr">3.22.81</bdi></a></h2>
+<ul>
+<li>Visual polish, same layout: the page box and zoom list share one fill, toolbar dividers are even, selected rows in the ›› menu are a soft highlight instead of a box, Find marks are a clear amber on dark and light pages, selected text is easier to see on dark pages, the rating and question cards have one raised surface and one button size, messages have a crisp edge, buttons fade smoothly (and not at all when the system asks for reduced motion), and keyboard focus is visible everywhere.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-80"><a href="#v3-22-80">Version <bdi dir="ltr">3.22.80</bdi></a></h2>
+<ul>
+<li>The side panel&#x27;s title (Pages / Document outline) is centred again.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-79"><a href="#v3-22-79">Version <bdi dir="ltr">3.22.79</bdi></a></h2>
+<ul>
+<li>Fixed a thin grey line that could appear inside a page (most visible in light mode while zoomed in): the page frame is now drawn on the page itself, so it always sits exactly on the page edges. The scroll bar is thicker and easier to see, in dark and in light mode.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-78"><a href="#v3-22-78">Version <bdi dir="ltr">3.22.78</bdi></a></h2>
+<ul>
+<li>The side panel&#x27;s view button (Pages / Document outline) has proper padding and a clearer look, and its icon changes to match the view that is open.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-77"><a href="#v3-22-77">Version <bdi dir="ltr">3.22.77</bdi></a></h2>
+<ul>
+<li>The moon button (and Alt+Shift+D) now only switches between dark and light: the viewer stays on in light mode, and Candlepage is turned off only with the switch in the extension window. The side panel&#x27;s title bar has the same colour as the panel, in dark and in light mode. Pages have a soft frame again, and a PDF opens with its first page fully below the toolbar instead of its top edge tucked under it.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-76"><a href="#v3-22-76">Version <bdi dir="ltr">3.22.76</bdi></a></h2>
+<ul>
+<li>QA fixes: the toolbar now fits windows down to 300px wide (the zoom list folds away first, so ›› and dark mode never fall off the edge), and the ›› menu no longer lists Features and settings twice. Page thumbnails show the printed page numbers (i, ii, 1, 2…) like the page box. A scanned book without its own outline can open the Outline view, where the button to read its chapters is. A short message no longer covers a card at the bottom of the window. A PDF on a website that cannot be reached now says so, instead of calling the file damaged.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-75"><a href="#v3-22-75">Version <bdi dir="ltr">3.22.75</bdi></a></h2>
+<ul>
+<li>Reliability fixes for the rating card and usage counts: the rating card shows only once and only in the tab you are looking at, even when several tabs open together, and Esc closes it. Counts are no longer lost when several tabs are open or a tab is closed right away.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-74"><a href="#v3-22-74">Version <bdi dir="ltr">3.22.74</bdi></a></h2>
+<ul>
+<li>New: optional anonymous usage counts, off by default. Candlepage asks once, and you can change it any time in the extension window. Only counts are sent (for example how many PDFs were opened and which tools were used), with no file names, no text and no lasting ID. “What would be sent” shows exactly what goes out.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-73"><a href="#v3-22-73">Version <bdi dir="ltr">3.22.73</bdi></a></h2>
+<ul>
+<li>New rating card: pick 1–5 stars with live feedback. 4–5 stars lead to the store review page, fewer lead to a quick way to tell us what to fix. Also fixed the review link, which led to a page that does not exist.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-72"><a href="#v3-22-72">Version <bdi dir="ltr">3.22.72</bdi></a></h2>
+<ul>
+<li>Removed unused remote download addresses from the OCR files (a Chrome Web Store requirement). OCR still runs fully on your device, with no internet needed.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-71"><a href="#v3-22-71">Version <bdi dir="ltr">3.22.71</bdi></a></h2>
+<ul>
+<li>Selecting text no longer offers to save everything as a formula. The “★ Add formula” button now appears only when the selection looks like a formula, and it has a clearer name and tooltip.</li>
+<li>The update notice no longer offers a tour of the right-click menu on every update.</li>
+<li>A small ▲ tab under the top bar hides it for more room to read; ▼ brings it back. Ctrl+F also brings it back.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-68"><a href="#v3-22-68">Version <bdi dir="ltr">3.22.68</bdi></a></h2>
+<ul>
+<li>The “All pictures in colour” button in a problem report now changes only the PDF you are reading, not every PDF. Reports on text or flat drawings now say that dark mode darkens those on purpose.</li>
+<li>The search box in Features and settings is taller.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-66"><a href="#v3-22-66">Version <bdi dir="ltr">3.22.66</bdi></a></h2>
+<ul>
+<li>Reading a scanned table of contents finds far more page numbers (each row’s number is read again on its own), and chapter titles in capitals are written normally.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-65"><a href="#v3-22-65">Version <bdi dir="ltr">3.22.65</bdi></a></h2>
+<ul>
+<li>The search box in Features and settings is taller and easier to see, with a search icon.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-64"><a href="#v3-22-64">Version <bdi dir="ltr">3.22.64</bdi></a></h2>
+<ul>
+<li>A scanned book now asks before it is read (OCR): Read it, or No, thanks, remembered for that book. The outline in the side panel has a button to read the chapters any time.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-63"><a href="#v3-22-63">Version <bdi dir="ltr">3.22.63</bdi></a></h2>
+<ul>
+<li>Features and settings is tighter and grouped by what you are doing (pictures, pages, scanned books, opening PDFs, tools, help), with a search box that understands English and Hebrew.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-62"><a href="#v3-22-62">Version <bdi dir="ltr">3.22.62</bdi></a></h2>
+<ul>
+<li>Removed “Take the tour” from the ›› menu: it restarted the tour on every refresh. The tour asked for from the extension window now runs once and a refresh does not start it again.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-61"><a href="#v3-22-61">Version <bdi dir="ltr">3.22.61</bdi></a></h2>
+<ul>
+<li>Reopening a scanned book shows the chapters read from its table of contents again (not the PDF’s own list), without repeating the notice.</li>
+<li>Features and settings &gt; Chapters from scanned books: a window that lists the kept chapters, with Read again and Remove (or Remove all).</li>
+<li>The Back to page button has an × to close it without jumping.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-60"><a href="#v3-22-60">Version <bdi dir="ltr">3.22.60</bdi></a></h2>
+<ul>
+<li>New store name and summary: “Candlepage: PDF Dark Mode – Night Reader, Smart Images &amp; Offline OCR”.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-59"><a href="#v3-22-59">Version <bdi dir="ltr">3.22.59</bdi></a></h2>
+<ul>
+<li>The second button of the scanned-book and pictures notices (&quot;Keep it light&quot;, &quot;Keep Auto&quot;) is readable again.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-58"><a href="#v3-22-58">Version <bdi dir="ltr">3.22.58</bdi></a></h2>
+<ul>
+<li>A scanned book opened with Picture colours on All (its pages stay light) now gets a one-time offer to show that book in dark mode; other PDFs keep their setting.</li>
+<li>The small &quot;file access is off&quot; note in the extension window is easier to see, and its button opens the guide that waits for the switch.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-57"><a href="#v3-22-57">Version <bdi dir="ltr">3.22.57</bdi></a></h2>
+<ul>
+<li>Scanned books: reading page numbers and chapters is faster (only the page edges are drawn, several readers work side by side, and the chapters are looked for at the same time), shows its progress with a Cancel button, and has an on/off switch in Features and settings (Read scanned books).</li>
+<li>While PDFs on your computer are blocked, the icon shows a bold red &quot;!&quot; instead of ON, and the badge itself hops.</li>
+<li>&quot;You were on page … last time&quot; appears only with Library and history on.</li>
+<li>Off picture mode no longer makes a normal PDF ask whether it is already dark.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-56"><a href="#v3-22-56">Version <bdi dir="ltr">3.22.56</bdi></a></h2>
+<ul>
+<li>PDFs reopen at the page you left only when Library and history is on; otherwise they open at the start.</li>
+<li>The Back to page button appears only after you type a page number (not after scrolling), and has a switch in Features and settings.</li>
+<li>Page numbers: roman numerals for the front matter (i, ii, … xiv), scanned books are read with the on-device text reader, and books whose scan skips pages are followed stretch by stretch.</li>
+<li>When a PDF’s own outline is useless (just &quot;001&quot;, &quot;002&quot; …), the chapters are read from its table of contents and shown in the side panel.</li>
+<li>Picture colours (Off, Auto, All) are now small boxes right in the right-click menu. Math tools are on by default.</li>
+<li>After this update, people on Off or Auto are told once that pictures can now stay as printed, with what their current setting does and one tap to switch.</li>
+<li>The PDF-access guide turns into the dark viewer for the very file it was opened for, the moment access is on.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-55"><a href="#v3-22-55">Version <bdi dir="ltr">3.22.55</bdi></a></h2>
+<ul>
+<li>The toolbar fits narrow and split-screen windows: page navigation, zoom and dark mode always stay; the rest folds into ›› (which also has Picture colours, Report a bug and the tour).</li>
+<li>Addresses that are not files (javascript:, data:) now say “Unsupported file URL”; a viewer opened with nothing says “No PDF is open”.</li>
+<li>Big or damaged PDFs show a page-shaped placeholder with “Opening PDF…” until the first page is drawn.</li>
+<li>Pictures are shown as printed by default. Auto is explained as the smart option that turns light screenshots dark, like a Windows program in dark mode. The tour cannot be skipped until a picture setting is chosen.</li>
+<li>Save image asks dark or light only in Auto, with a preview of each; Off saves dark, All saves as printed.</li>
+<li>PDFs on your computer while file access is off: a &quot;!&quot; on the icon (it hops now and then), a clear card in the extension window, a step in the tour, and a guide that waits live while the settings window is open and reopens the PDF in dark mode once access is on. One &quot;Don’t show again&quot; stops every reminder and leaves a small note in the extension window.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-54"><a href="#v3-22-54">Version <bdi dir="ltr">3.22.54</bdi></a></h2>
+<ul>
+<li>Opening a PDF from your computer while Chrome keeps file access off now opens a short guide next to it: one button goes straight to the right switch, and once it is on, the PDF reopens in dark mode by itself. Not now keeps it quiet for the session; Don’t ask again stops it.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-53"><a href="#v3-22-53">Version <bdi dir="ltr">3.22.53</bdi></a></h2>
+<ul>
+<li>QA fixes: arrow keys now move through the right-click menu; Esc closes the report window; the Save image frame no longer vanishes when the page is redrawn; saved pictures are named after the PDF file; the viewer opened with no file says so and offers Open a PDF…; the extension window lists up to 200 PDFs with their best names; pressing Show on page again no longer piles up frames; the picture-colours card fits small windows.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-52"><a href="#v3-22-52">Version <bdi dir="ltr">3.22.52</bdi></a></h2>
+<ul>
+<li>Picture colours example now always shows two pictures, a photo and a drawing, so Off, Auto and All look different from each other. Both come from the open PDF when it has both kinds; otherwise one is a drawn example.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-51"><a href="#v3-22-51">Version <bdi dir="ltr">3.22.51</bdi></a></h2>
+<ul>
+<li>New: choose how pictures look (Off, Auto, All), each explained and shown live on a picture from the open PDF (or a drawn example when the page has none). It is in the tours, in View &gt; Picture colours… on the right-click menu, and in the colour report.</li>
+<li>Report &gt; Colours look inverted now offers the quick fix first: All pictures in colour, with Undo. The Report submenu has it too.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-50"><a href="#v3-22-50">Version <bdi dir="ltr">3.22.50</bdi></a></h2>
+<ul>
+<li>Pressing Report while a report is open no longer moves its window: it stays in place and lights up for a moment, as if to say finish this one first.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-49"><a href="#v3-22-49">Version <bdi dir="ltr">3.22.49</bdi></a></h2>
+<ul>
+<li>Right-clicking the extension’s own menu no longer opens the browser’s menu on top of it.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-48"><a href="#v3-22-48">Version <bdi dir="ltr">3.22.48</bdi></a></h2>
+<ul>
+<li>Report &gt; Colours look inverted no longer cuts a picture by itself: you choose to snip the problem area or take the whole page. Pressing Report again while a report is open makes it nod instead of opening another. No right-click menu opens on top of the snip box or the Save image frame.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-47"><a href="#v3-22-47">Version <bdi dir="ltr">3.22.47</bdi></a></h2>
+<ul>
+<li>Show on page: the frame now also includes text that spills out of the link’s box, so a whole title is inside it.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-46"><a href="#v3-22-46">Version <bdi dir="ltr">3.22.46</bdi></a></h2>
+<ul>
+<li>PDFs on the page: Open now opens the PDF in a new tab and keeps you on the page (a switch under the list turns that off). Show on page draws a smooth frame that fits the whole link, including parts that stick out, and fades away after two seconds. Search-result links are named by their title.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-45"><a href="#v3-22-45">Version <bdi dir="ltr">3.22.45</bdi></a></h2>
+<ul>
+<li>When the page you are on has PDFs, the extension window opens with a card at the top: the name of each PDF, Open (in the dark viewer) and Show on page, which highlights it on the page for two seconds.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-44"><a href="#v3-22-44">Version <bdi dir="ltr">3.22.44</bdi></a></h2>
+<ul>
+<li>After an update the toolbar icon keeps hopping beside the NEW badge until you open the extension window.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-43"><a href="#v3-22-43">Version <bdi dir="ltr">3.22.43</bdi></a></h2>
+<ul>
+<li>Save image as…: the buttons in the frame bar are all the same height and no longer wrap.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-42"><a href="#v3-22-42">Version <bdi dir="ltr">3.22.42</bdi></a></h2>
+<ul>
+<li>The right-click menu ends with a hint: hold Shift and right-click for the browser’s own menu.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-41"><a href="#v3-22-41">Version <bdi dir="ltr">3.22.41</bdi></a></h2>
+<ul>
+<li>Save image as…: after Save you choose Dark or Light (as printed), with a box to remember the choice. A &quot;Change&quot; link in the frame bar and a switch in Features and settings bring the question back.</li>
+<li>After an update the toolbar icon hops a few times next to the NEW badge, until you open the extension window.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-40"><a href="#v3-22-40">Version <bdi dir="ltr">3.22.40</bdi></a></h2>
+<ul>
+<li>After an update, the extension window has a &quot;Show me what is new&quot; button: it opens the welcome PDF with the tour of the new features.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-39"><a href="#v3-22-39">Version <bdi dir="ltr">3.22.39</bdi></a></h2>
+<ul>
+<li>A short one-time tour of what is new: it opens the right-click menu, shows the Save image frame on a picture, and points to the Picture colours buttons.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-38"><a href="#v3-22-38">Version <bdi dir="ltr">3.22.38</bdi></a></h2>
+<ul>
+<li>Save image as…: a frame now appears round the picture. Move it or pull its edges to take the whole picture (it is sometimes cut into pieces in the PDF), then press Save.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-37"><a href="#v3-22-37">Version <bdi dir="ltr">3.22.37</bdi></a></h2>
+<ul>
+<li>SharePoint and OneDrive links that end in ?web=1 (they give a web page instead of the file) now open in the viewer: Candlepage asks the same address for the file itself.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-36"><a href="#v3-22-36">Version <bdi dir="ltr">3.22.36</bdi></a></h2>
+<ul>
+<li>The Picture colours buttons (Off, Auto, All) work again with the new colour engine: Off turns pictures dark with the page, All keeps every picture as printed, Auto decides for each picture.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-35"><a href="#v3-22-35">Version <bdi dir="ltr">3.22.35</bdi></a></h2>
+<ul>
+<li>Screenshots in dark mode: dark buttons and selected rows with light lettering (a dark red &quot;Add&quot; button, a blue selected row) stay as printed and can be read.</li>
+<li>No more white patches inside highlight frames in screenshots, and a screenshot that is mostly white (a table beside a coloured panel) now turns dark with the page.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-34"><a href="#v3-22-34">Version <bdi dir="ltr">3.22.34</bdi></a></h2>
+<ul>
+<li>Right-click submenus open beside the menu with a small gap instead of overlapping it.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-33"><a href="#v3-22-33">Version <bdi dir="ltr">3.22.33</bdi></a></h2>
+<ul>
+<li>The small prompts (Help improve Candlepage, file access, colour hints) are light in light mode.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-32"><a href="#v3-22-32">Version <bdi dir="ltr">3.22.32</bdi></a></h2>
+<ul>
+<li>The report window is light in light mode (it was always dark).</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-31"><a href="#v3-22-31">Version <bdi dir="ltr">3.22.31</bdi></a></h2>
+<ul>
+<li>Right-click on a picture: Save image as… saves it as printed (original colours).</li>
+<li>Right-click menu is shorter: zoom, rotate, page and presentation options moved into a View submenu, with Reload and Document properties added.</li>
+<li>The Report submenu no longer closes by itself when you hover it.</li>
+<li>Report, Colours look inverted, in light mode: the second picture now shows how dark mode draws the area, instead of a second light picture.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-30"><a href="#v3-22-30">Version <bdi dir="ltr">3.22.30</bdi></a></h2>
+<ul>
+<li>The right-click menu is smaller and opens where Windows would open it: at the pointer, flipping up or to the left when there is no room, and never under the taskbar.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-29"><a href="#v3-22-29">Version <bdi dir="ltr">3.22.29</bdi></a></h2>
+<ul>
+<li>The right-click menu is on by default and can be switched off in Features (Right-click menu). It now opens anywhere in the viewer, and stays open until you click away, scroll or press Escape.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-28"><a href="#v3-22-28">Version <bdi dir="ltr">3.22.28</bdi></a></h2>
+<ul>
+<li>Right-click menu inside the viewer: copy, select all, find, zoom, rotate, first and last page, dark or light mode, save, print, and a Report submenu (Colours look inverted, Bug). Hold Shift for the browser menu.</li>
+<li>Report, Colours look inverted: it opens with the spot you clicked, shown as printed next to how dark mode shows it, before anything is sent. The &quot;as printed&quot; picture is now drawn from the PDF itself.</li>
+<li>Coloured lettering on a tinted button or label inside a picture (brown on pale yellow) stays readable in dark mode.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-27"><a href="#v3-22-27">Version <bdi dir="ltr">3.22.27</bdi></a></h2>
+<ul>
+<li>Small photos inside screenshots (a picture in a dialog box) no longer break into pale patches round their edges.</li>
+<li>White lettering on a blue title bar stays white, and blue links inside pictures are lighter, so they can be read on the dark page.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-26"><a href="#v3-22-26">Version <bdi dir="ltr">3.22.26</bdi></a></h2>
+<ul>
+<li>Smaller, cleaner package: no packed files inside, so the Edge store accepts it.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-25"><a href="#v3-22-25">Version <bdi dir="ltr">3.22.25</bdi></a></h2>
+<ul>
+<li>The &quot;what is new&quot; card is smaller and cleaner: a slim header with a Got it link, and a short list that scrolls.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-24"><a href="#v3-22-24">Version <bdi dir="ltr">3.22.24</bdi></a></h2>
+<ul>
+<li>After an update, the toolbar icon shows a blue NEW badge until you open the popup and dismiss the &quot;what is new&quot; card.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-23"><a href="#v3-22-23">Version <bdi dir="ltr">3.22.23</bdi></a></h2>
+<ul>
+<li>Note cards and framed boxes: the text on them no longer stays black on a dark card, and the soft shadows under them no longer stay white.</li>
+<li>Labels inside diagrams (dark lettering on pale orange or sky-blue shapes) can be read again in dark mode.</li>
+<li>Labels and leader lines round a cut-out illustration turn light with the page instead of breaking up into black letters and white squares.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-22"><a href="#v3-22-22">Version <bdi dir="ltr">3.22.22</bdi></a></h2>
+<ul>
+<li>Pages and table cells no longer stay white now and then when several pages are drawn at once (a page and its thumbnail).</li>
+<li>Highlighter marks keep their colour in dark mode, with the text on them still readable; shadows and washes laid on with &quot;multiply&quot; no longer black out what is under them.</li>
+<li>Text on a coloured card (an amber invoice panel) keeps a colour you can read.</li>
+<li>Line drawings with a see-through margin, flat maps and photographs cut to a shape are shown the right way round.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-21"><a href="#v3-22-21">Version <bdi dir="ltr">3.22.21</bdi></a></h2>
+<ul>
+<li>Photographs shot against a pale, softly shaded backdrop (a hospital wall, a curtain) now show whole in dark mode instead of with black blotches, and product photos cut out on white no longer show blocky squares inside them.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-20"><a href="#v3-22-20">Version <bdi dir="ltr">3.22.20</bdi></a></h2>
+<ul>
+<li>Photographs with soft, smooth areas (skin, clothing, a pale backdrop) now show whole in dark mode instead of as a noisy patchwork of dark and light squares.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-19"><a href="#v3-22-19">Version <bdi dir="ltr">3.22.19</bdi></a></h2>
+<ul>
+<li>Scanned pages made of layers (a background plus a separate text layer) now show light, readable text in dark mode instead of faint grey text.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-18"><a href="#v3-22-18">Version <bdi dir="ltr">3.22.18</bdi></a></h2>
+<ul>
+<li>Pictures inside documents (such as box-and-arrow diagrams) look calmer in dark mode: no bright colour fringes around text, no glowing halo around soft shadows, and pale tinted boxes stay a quiet dark tone.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-17"><a href="#v3-22-17">Version <bdi dir="ltr">3.22.17</bdi></a></h2>
+<ul>
+<li>Diagrams with soft grey shadows around boxes (such as a tree of boxes) no longer get a bright glow in dark mode.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-16"><a href="#v3-22-16">Version <bdi dir="ltr">3.22.16</bdi></a></h2>
+<ul>
+<li>A grey portrait photo is now kept whole in dark mode instead of being half inverted.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-15"><a href="#v3-22-15">Version <bdi dir="ltr">3.22.15</bdi></a></h2>
+<ul>
+<li>Drawings on a see-through background (such as a circle full of coloured strokes) no longer show a pale patch in dark mode.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-14"><a href="#v3-22-14">Version <bdi dir="ltr">3.22.14</bdi></a></h2>
+<ul>
+<li>Pictures in diagrams are drawn better in dark mode: labels and letters on a see-through figure stay readable, a picture of a drawing is no longer a patchwork of pale squares, and the faint blocks around chart bars are gone. The page thumbnails in the side bar now follow light and dark mode too.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-13"><a href="#v3-22-13">Version <bdi dir="ltr">3.22.13</bdi></a></h2>
+<ul>
+<li>The calculator and graph panel is redesigned: a floating sheet with a segmented tab bar, big result card, quick keys (x, √, π, sin…), tap-to-try examples, zoom buttons on the graph and tidy lists. The Features sheet follows light mode, the menu behind the » button is no longer see-through, and pages are redrawn every time you switch dark mode on and off.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-12"><a href="#v3-22-12">Version <bdi dir="ltr">3.22.12</bdi></a></h2>
+<ul>
+<li>A QR code (a square black and white picture) is no longer turned into a negative on a dark page. It is shown as printed, so it scans.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-11"><a href="#v3-22-11">Version <bdi dir="ltr">3.22.11</bdi></a></h2>
+<ul>
+<li>Equations that are only a picture (a scan, a worksheet drawn as images) are now read from the picture on your computer when you snip them: check the text, then press Calc. Nothing is uploaded. The calculator also simplifies an expression with letters in it: it expands the brackets, collects like terms, cancels common factors, factors the result and shows the steps.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-10"><a href="#v3-22-10">Version <bdi dir="ltr">3.22.10</bdi></a></h2>
+<ul>
+<li>The equation tool reads more of what books print: a sum with its limits above and below, a limit with x→2 under &quot;lim&quot;, a label such as &quot;Total:&quot; in front of a sum, and money signs ($, €, ₪) in front of numbers.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-9"><a href="#v3-22-9">Version <bdi dir="ltr">3.22.9</bdi></a></h2>
+<ul>
+<li>The picture of a snipped equation is shown as printed (a light page with black ink) again, instead of dark, and a stacked fraction with the exercise letter in front of it (a. 4 over 6) is read as a fraction.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-8"><a href="#v3-22-8">Version <bdi dir="ltr">3.22.8</bdi></a></h2>
+<ul>
+<li>White text on a coloured banner or picture (a white title on a red band) keeps its white instead of turning dark, and white gaps inside a photo of an object (the space between a faucet and its handles) now go dark with the page.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-7"><a href="#v3-22-7">Version <bdi dir="ltr">3.22.7</bdi></a></h2>
+<ul>
+<li>A photograph under a pale wash (an advertisement with a faded photo behind the text) is now drawn as it is, instead of broken into dark blocks. Infographics saved as pictures on a tinted pale background no longer get bright outlines around their text, and a back cover with a photograph cut to a triangle no longer leaves black text on the dark page. Dark blue or dark red text is lightened so it can be read on the dark page, a dark slide on a white page stays dark, and white text on a dark box or a blue slide stays white. People who used Candlepage before are also told once about the new colour engine. You can go back to the classic engine from the brightness button. If you turned anonymous reports on, Candlepage can now also tell the developer, with numbers only, when a page you are reading looks wrong.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-6"><a href="#v3-22-6">Version <bdi dir="ltr">3.22.6</bdi></a></h2>
+<ul>
+<li>A dark background shape that continues a dark screenshot (a dark interface with white cards) now stays dark instead of turning light grey.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-5"><a href="#v3-22-5">Version <bdi dir="ltr">3.22.5</bdi></a></h2>
+<ul>
+<li>Dark pictures (dark slides, dark screenshots) are left as they are, big dark panels inside a picture stay dark, and a white wash drawn over a photo no longer turns into a dark veil that hides it.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-4"><a href="#v3-22-4">Version <bdi dir="ltr">3.22.4</bdi></a></h2>
+<ul>
+<li>Photographs inside pictures of whole pages or slides are protected better: smooth parts of a face or a grey backdrop no longer turn into a negative.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-3"><a href="#v3-22-3">Version <bdi dir="ltr">3.22.3</bdi></a></h2>
+<ul>
+<li>Fewer white boxes around charts, maps and button graphics that are saved as pictures: grey maps on a white sheet, blue buttons and purple gradients with a white margin now turn dark with the page.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-2"><a href="#v3-22-2">Version <bdi dir="ltr">3.22.2</bdi></a></h2>
+<ul>
+<li>A dark coloured header or footer band (a navy banner, say) now keeps its printed colour and its white text, instead of turning light with dark text.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-1"><a href="#v3-22-1">Version <bdi dir="ltr">3.22.1</bdi></a></h2>
+<ul>
+<li>Better handling of charts and infographics saved as pictures on a pale sheet (they turn dark with their colours kept), and fewer photographs on such sheets turning negative.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-22-0"><a href="#v3-22-0">Version <bdi dir="ltr">3.22.0</bdi></a></h2>
+<ul>
+<li>Candlepage now draws each page with its colours mapped as it is drawn, instead of inverting the finished page. Charts, infographics, colour swatches and slides keep their real colours, white areas turn dark, and pages that are already dark stay dark. You can go back to the classic engine from the brightness button.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-21-2"><a href="#v3-21-2">Version <bdi dir="ltr">3.21.2</bdi></a></h2>
+<ul>
+<li>The experimental colour engine now also handles pictures: charts and graphics on a light sheet turn dark with their saturated colours kept (colour swatches stay orange, yellow, green), a page that is dark already stays dark, and cartoons keep their skin tones. One known gap: a photograph embedded inside a screenshot of a whole slide can still look negative.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-21-1"><a href="#v3-21-1">Version <bdi dir="ltr">3.21.1</bdi></a></h2>
+<ul>
+<li>The experimental colour engine now handles coloured slides: white text on a purple or blue slide stays white and readable, while white and black panels on a page still turn dark.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-21-0"><a href="#v3-21-0">Version <bdi dir="ltr">3.21.0</bdi></a></h2>
+<ul>
+<li>New, experimental: a colour engine that maps colours while the page is drawn instead of inverting the finished page. Charts, gradients and coloured shapes keep their colours, plain text and white areas turn dark, and scans turn dark while photos stay as they are. Turn it on under the brightness button (“New colour engine”); it is off by default so you can compare.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-20-4"><a href="#v3-20-4">Version <bdi dir="ltr">3.20.4</bdi></a></h2>
+<ul>
+<li>The colour notice is now a small card in the corner instead of a wide bar: a title, one sentence about what was found, one main button, a quieter “Help fix this”, and a link to turn picture colours off for this PDF only. It can be reached with the keyboard, closed with Esc, is read out politely by screen readers, stays put while you hover over it, and works right-to-left.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-20-3"><a href="#v3-20-3">Version <bdi dir="ltr">3.20.3</bdi></a></h2>
+<ul>
+<li>The colour question now only appears when the page really shows an area as a negative of the printed one: the area is outlined on the page, the bar says what it found, and it goes away when you turn to another page. “Help fix this” adds a picture of just that area. Fixed a false alarm on pages with text over a grey background.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-20-2"><a href="#v3-20-2">Version <bdi dir="ltr">3.20.2</bdi></a></h2>
+<ul>
+<li>A small bar now also appears when a coloured chart or figure on the page may have been left inverted. Its “Help fix this” button opens a report with a small picture of the page already added; you see exactly what is sent, can remove the picture, and nothing leaves until you press Send. The bar is also laid out better and waits when another question is showing.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-20-1"><a href="#v3-20-1">Version <bdi dir="ltr">3.20.1</bdi></a></h2>
+<ul>
+<li>Turning the extension on while a PDF is already open inside a website (or in a tab) now switches it to the dark viewer straight away. Before, you had to refresh the page. Also, if Chrome&#x27;s “Allow access to file URLs” is off (so PDFs from your computer cannot open), a small notice now says so once, with a button to the setting.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-20-0"><a href="#v3-20-0">Version <bdi dir="ltr">3.20.0</bdi></a></h2>
+<ul>
+<li>When a page may have lost its picture colours, or shows colours that look wrong, a small bar offers to keep the colours, to turn picture colours off, or to report it. Both choices now apply to that PDF only. If you turned on anonymous reports, a short numbers-only note (no pictures, no content) is also sent by itself.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-9"><a href="#v3-19-9">Version <bdi dir="ltr">3.19.9</bdi></a></h2>
+<ul>
+<li>Charts: a pie chart whose grey, brown or black slices were left inverted (and cut in half at the edge of the kept area) now keeps all its slices in their own colours, and the small words and numbers in a kept chart are no longer drawn twice.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-8"><a href="#v3-19-8">Version <bdi dir="ltr">3.19.8</bdi></a></h2>
+<ul>
+<li>Windows: text could be mistaken for a picture. Windows draws a thin coloured edge on every letter (sub-pixel text), and in some documents the detector took headings and table headers for pictures and showed them as bright patches. Colour now has to be at least three pixels wide to count, so those edges are ignored.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-7"><a href="#v3-19-7">Version <bdi dir="ltr">3.19.7</bdi></a></h2>
+<ul>
+<li>Charts: the labels under a chart (for example the words under the bars on the welcome page) could look doubled or outlined in dark mode. Only the coloured marks of a chart are kept as they were now; its text is drawn once, by the dark page.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-6"><a href="#v3-19-6">Version <bdi dir="ltr">3.19.6</bdi></a></h2>
+<ul>
+<li>Faster and lighter on the processor: plain-text pages are no longer scanned for pictures (about half the work on a long text document), and image-heavy pages no longer read their drawing instructions twice. The analysis also runs in smaller steps, so scrolling stays smooth.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-5"><a href="#v3-19-5">Version <bdi dir="ltr">3.19.5</bdi></a></h2>
+<ul>
+<li>The toolbar number now counts PDFs shown in frames too, including ones the extension has already opened in dark mode, so a page with two embedded PDFs shows 2 instead of 1.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-4"><a href="#v3-19-4">Version <bdi dir="ltr">3.19.4</bdi></a></h2>
+<ul>
+<li>If the report server is busy or you have sent many reports, your report is now saved and sent automatically later instead of being lost. The message tells you so.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-3"><a href="#v3-19-3">Version <bdi dir="ltr">3.19.3</bdi></a></h2>
+<ul>
+<li>The toolbar button now shows a number when the page you are on links to or embeds PDFs, so you know you can open them in dark mode. The list of PDFs on a page is now one tidy row that expands, and only real PDFs are listed (chat widgets and other frames are skipped). If a PDF opened from that list is not a PDF after all, you now get a clear message instead of a blank page.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-2"><a href="#v3-19-2">Version <bdi dir="ltr">3.19.2</bdi></a></h2>
+<ul>
+<li>Slides with a solid coloured background (a blue title slide, say) now stay as designed instead of turning into a dull negative. Zooming in and out no longer changes which pictures are kept, and white chart screenshots are no longer cut into black holes. The &quot;PDFs on this page&quot; section now lists every PDF linked or embedded on the page (and hides itself when there are none). The page-number note and the report question no longer appear on top of each other.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-1"><a href="#v3-19-1">Version <bdi dir="ltr">3.19.1</bdi></a></h2>
+<ul>
+<li>Bar charts drawn in solid colours now keep their colours in dark mode instead of turning into negatives.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-19-0"><a href="#v3-19-0">Version <bdi dir="ltr">3.19.0</bdi></a></h2>
+<ul>
+<li>The question about sending anonymous failure reports now appears once in the viewer, right after the first-run tour, instead of only in the extension window.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-18-1"><a href="#v3-18-1">Version <bdi dir="ltr">3.18.1</bdi></a></h2>
+<ul>
+<li>The welcome PDF now names the Mac shortcuts (Option instead of Alt).</li>
+</ul></section>
+<section class="rel"><h2 id="v3-18-0"><a href="#v3-18-0">Version <bdi dir="ltr">3.18.0</bdi></a></h2>
+<ul>
+<li>Hold Alt+O to see the page as printed, and let go to return to dark mode. The extension window now tells you when PDFs on your computer are off, with a button to the right Chrome page. The welcome PDF mentions the new key.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-17-0"><a href="#v3-17-0">Version <bdi dir="ltr">3.17.0</bdi></a></h2>
+<ul>
+<li>The extras button (four squares) now shows a small dot until you open it once, so page numbers, the library and the maths tools are easier to find. When a book&#x27;s page numbers are set up for you, a short message says so and lets you change them.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-16-1"><a href="#v3-16-1">Version <bdi dir="ltr">3.16.1</bdi></a></h2>
+<ul>
+<li>The welcome PDF now comes in Hebrew too, and the first-run tour is shorter (3 steps instead of 6).</li>
+</ul></section>
+<section class="rel"><h2 id="v3-16-0"><a href="#v3-16-0">Version <bdi dir="ltr">3.16.0</bdi></a></h2>
+<ul>
+<li>After installing, a short welcome PDF (in Hebrew or English) opens in dark mode so you can see it working straight away, with the main features and setup steps. The rating request now comes after 3 PDFs over 2 days.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-15-0"><a href="#v3-15-0">Version <bdi dir="ltr">3.15.0</bdi></a></h2>
+<ul>
+<li>Every report now uses the same small window: a short text, exactly what is sent, and an animated result. &quot;Report a bug&quot; in this window sends your note from here; email is still available as a link inside it, for when you want a reply.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-14-5"><a href="#v3-14-5">Version <bdi dir="ltr">3.14.5</bdi></a></h2>
+<ul>
+<li>The colour report window now shows a thin progress line while sending, then a drawn check mark (or a cross with the reason).</li>
+</ul></section>
+<section class="rel"><h2 id="v3-14-4"><a href="#v3-14-4">Version <bdi dir="ltr">3.14.4</bdi></a></h2>
+<ul>
+<li>Pages with a dark or mid-dark background (slides, dark-themed documents) now stay as designed instead of turning light in dark mode.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-14-3"><a href="#v3-14-3">Version <bdi dir="ltr">3.14.3</bdi></a></h2>
+<ul>
+<li>Reports now carry an anonymous ID issued by the report server, which makes fake reports much harder. Nothing is contacted until a report is sent.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-14-2"><a href="#v3-14-2">Version <bdi dir="ltr">3.14.2</bdi></a></h2>
+<ul>
+<li>Mid-dark title bands (slate or navy with white text) now keep their colours instead of turning into light bars.</li>
+<li>Reports no longer include the folders of a PDF opened from your own computer.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-14-1"><a href="#v3-14-1">Version <bdi dir="ltr">3.14.1</bdi></a></h2>
+<ul>
+<li>When a colour report cannot be sent, the window now says why.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-14-0"><a href="#v3-14-0">Version <bdi dir="ltr">3.14.0</bdi></a></h2>
+<ul>
+<li>If photo-like areas on a page were left without their colours, a small bar offers to keep picture colours.</li>
+<li>&quot;Colours look wrong?&quot; can now include two pictures of just the area you choose (as printed and in dark mode) and a short written finding: drag a box around it, see it, then press Send.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-11"><a href="#v3-13-11">Version <bdi dir="ltr">3.13.11</bdi></a></h2>
+<ul>
+<li>&quot;What is new&quot; in the extension window now shows the whole version history, any time.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-10"><a href="#v3-13-10">Version <bdi dir="ltr">3.13.10</bdi></a></h2>
+<ul>
+<li>Outline page ranges now sit at the right of each title.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-9"><a href="#v3-13-9">Version <bdi dir="ltr">3.13.9</bdi></a></h2>
+<ul>
+<li>In the document outline, every entry now shows the pages of its section (for example 10–30).</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-8"><a href="#v3-13-8">Version <bdi dir="ltr">3.13.8</bdi></a></h2>
+<ul>
+<li>Product photos on white backgrounds now sit naturally on the dark page instead of in white boxes.</li>
+<li>New: &quot;Colours look wrong?&quot; in Features and settings sends a small report (sizes of what was kept, no content) after showing it to you.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-7"><a href="#v3-13-7">Version <bdi dir="ltr">3.13.7</bdi></a></h2>
+<ul>
+<li>Bright parts of photos, such as white curtains or windows, are no longer cut out in dark mode.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-6"><a href="#v3-13-6">Version <bdi dir="ltr">3.13.6</bdi></a></h2>
+<ul>
+<li>After a jump to another page, the &quot;Back to page&quot; button stays on the toolbar until you use it. You can make it fade away again in Features and settings.</li>
+<li>A gear button on the toolbar opens Features and settings directly.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-5"><a href="#v3-13-5">Version <bdi dir="ltr">3.13.5</bdi></a></h2>
+<ul>
+<li>PDFs opened from a GitHub file page now open from the file itself, in dark mode.</li>
+<li>The window asks once whether you want to send anonymous failure reports.</li>
+<li>Failures that happen after a first retry are reported too (when reports are on).</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-4"><a href="#v3-13-4">Version <bdi dir="ltr">3.13.4</bdi></a></h2>
+<ul>
+<li>This window now tells you what changed after an update.</li>
+<li>Logos, ribbons and coloured panels on invoices and brochures are kept whole, with no white boxes or half-inverted parts.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-3"><a href="#v3-13-3">Version <bdi dir="ltr">3.13.3</bdi></a></h2>
+<ul>
+<li>A calmer popup: more space between books and buttons, fewer icons.</li>
+<li>Pictures and logos that sit on coloured panels keep their colours, without a white box around them.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-13-0"><a href="#v3-13-0">Version <bdi dir="ltr">3.13.0</bdi></a></h2>
+<ul>
+<li>Optional anonymous failure reports (off by default) to help fix PDFs that do not open.</li>
+<li>Small colour logos keep their colours in dark mode.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-12-0"><a href="#v3-12-0">Version <bdi dir="ltr">3.12.0</bdi></a></h2>
+<ul>
+<li>A one-time invitation to rate the extension.</li>
+<li>A note when some pages of a file could not be drawn.</li>
+<li>QR codes keep their colours so they still scan.</li>
+</ul></section>
+<section class="rel"><h2 id="v3-11-7"><a href="#v3-11-7">Version <bdi dir="ltr">3.11.7</bdi></a></h2>
+<ul>
+<li>PDFs inside small frames of a website now open in a compact viewer, with a button to open the full one.</li>
+<li>More PDFs that sit behind sign-in or protection pages now open in dark mode.</li>
+</ul></section>
+</details>
+<footer><a href="../">Candlepage home</a> · <a href="../pdf-dark-mode/">PDF dark mode: every option compared</a> · <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">Privacy policy</a> · <a href="../he/whats-new/" hreflang="he" lang="he">עברית</a></footer>
+</main>
+<script>
+(function(){var q=document.getElementById('q'),rels=[].slice.call(document.querySelectorAll('.rel')),older=document.querySelector('details.older'),empty=document.querySelector('.empty');
+var items=rels.map(function(r){return [].slice.call(r.querySelectorAll('li')).map(function(li){return {li:li,t:li.textContent}})});
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function run(){var v=q.value.trim().toLowerCase(),any=false;
+rels.forEach(function(r,i){var n=0;items[i].forEach(function(it){var k=!v||it.t.toLowerCase().indexOf(v)>=0;it.li.hidden=!k;
+if(k&&v){var t=it.t,j=t.toLowerCase().indexOf(v);it.li.innerHTML=esc(t.slice(0,j))+'<mark>'+esc(t.slice(j,j+v.length))+'</mark>'+esc(t.slice(j+v.length))}else it.li.textContent=it.t;if(k)n++});r.hidden=!n;if(n)any=true});
+if(older){if(v)older.open=true;older.hidden=v&&!older.querySelector('.rel:not([hidden])')}
+empty.style.display=any?'none':'block'}
+q.addEventListener('input',run);if(location.hash&&older&&older.querySelector(location.hash))older.open=true})();
+</script>
+</body></html>
