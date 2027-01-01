@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hebrew PDF Reader for Chrome and Edge: Search, Copy, Forms – Candlepage</title>
+<meta name="description" content="Read Hebrew PDFs in Chrome and Edge with text that searches, selects and copies in the right order, forms that start on the right, and a dark page. Includes a test file, results and known limits.">
+<link rel="canonical" href="https://mrsshh.github.io/candlepage/hebrew-pdf/">
+<link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/hebrew-pdf/">
+<link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/hebrew-pdf/">
+<link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/hebrew-pdf/">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Candlepage"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Reading Hebrew PDFs in Chrome and Edge">
+<meta property="og:description" content="Read Hebrew PDFs in Chrome and Edge with text that searches, selects and copies in the right order, forms that start on the right, and a dark page. Includes a test file, results and known limits.">
+<meta property="og:url" content="https://mrsshh.github.io/candlepage/hebrew-pdf/">
+<meta property="og:image" content="https://mrsshh.github.io/candlepage/img/pages/hebrew-pdf-dark-en.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mrsshh.github.io/candlepage/hebrew-pdf/#article","headline":"Reading Hebrew PDFs in Chrome and Edge","description":"Read Hebrew PDFs in Chrome and Edge with text that searches, selects and copies in the right order, forms that start on the right, and a dark page. Includes a test file, results and known limits.","inLanguage":"en","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","@id":"https://mrsshh.github.io/candlepage/#ben","name":"Ben Meitav"},"publisher":{"@id":"https://mrsshh.github.io/candlepage/#org"},"image":"https://mrsshh.github.io/candlepage/img/pages/hebrew-pdf-dark-en.webp","mainEntityOfPage":"https://mrsshh.github.io/candlepage/hebrew-pdf/","about":{"@id":"https://mrsshh.github.io/candlepage/#app"}},{"@type":"FAQPage","@id":"https://mrsshh.github.io/candlepage/hebrew-pdf/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is there a PDF reader for Chrome that supports Hebrew?","acceptedAnswer":{"@type":"Answer","text":"Yes. Candlepage opens PDFs in Chrome and Edge, puts Hebrew lines into reading order for search, selection and copying, and has a Hebrew interface. Hebrew Reader is another extension, aimed at studying Hebrew, with vowel points, a dictionary and read-aloud."}},{"@type":"Question","name":"Why does search find nothing in my Hebrew PDF?","acceptedAnswer":{"@type":"Answer","text":"Either the page is a scan and holds no text at all, or the text is stored in a different order from the one you type. Try to select a word with the mouse: if nothing is selected, it is a scan. Candlepage tells you when a page is only a picture."}},{"@type":"Question","name":"Does Candlepage recognise Hebrew in scanned PDFs?","acceptedAnswer":{"@type":"Answer","text":"No. Its offline text recognition is in English and is used for page numbers, contents pages and equations. For scans, try text recognition in Chrome itself or in Acrobat, and check the result."}},{"@type":"Question","name":"Does it support vowel points (niqqud)?","acceptedAnswer":{"@type":"Answer","text":"Yes, for search and copying, in PDFs that contain the points as text."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Candlepage","item":"https://mrsshh.github.io/candlepage/"},{"@type":"ListItem","position":2,"name":"Hebrew PDFs","item":"https://mrsshh.github.io/candlepage/hebrew-pdf/"}]},{"@type":"Organization","@id":"https://mrsshh.github.io/candlepage/#org","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","logo":{"@type":"ImageObject","url":"https://mrsshh.github.io/candlepage/img/icon-512.png","width":512,"height":512}},{"@type":"SoftwareApplication","@id":"https://mrsshh.github.io/candlepage/#app","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Microsoft Edge","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+<style>
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#9c5c00;--ink:#fff;--good:#2f7d4f;--bad:#b3422e;--mid:#8a6a12}
+@media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--good:#6cc58f;--bad:#f08a76;--mid:#e3c068}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}
+main{max-width:760px;margin:0 auto;padding:28px 0 64px}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:12px}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav .lang{color:var(--amber);font-weight:500}
+.crumb{font-size:14px;color:var(--muted);margin:22px 0 0}.crumb a{color:var(--muted)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:10px 0 14px;letter-spacing:-.02em}
+h2{font-size:clamp(23px,4.4vw,30px);line-height:1.2;margin:52px 0 12px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:19px;margin:26px 0 6px}
+p,li{color:var(--muted)}p{margin:0 0 14px}strong{color:var(--fg)}
+a{color:var(--amber)}
+.lead{font-size:19px;color:var(--fg);opacity:.85}
+.meta{font-size:14px;color:var(--muted);margin-bottom:22px}
+.quick{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--amber);border-radius:12px;padding:16px 18px;margin:22px 0}
+.quick p{margin:0;color:var(--fg)}
+.toc{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0;font-size:15.5px}
+.toc ol{margin:6px 0 0;padding-inline-start:20px;columns:2;column-gap:28px}.toc li{margin:3px 0;break-inside:avoid}
+@media (max-width:560px){.toc ol{columns:1}}
+figure{margin:20px 0 28px}figure img,figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.tw{overflow-x:auto;margin:16px 0 8px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);color:var(--fg);font-weight:650}tr:last-child td{border-bottom:0}
+td:first-child{color:var(--fg);font-weight:600}
+.y{color:var(--good);font-weight:650}.n{color:var(--bad);font-weight:650}.m{color:var(--mid);font-weight:650}
+tr.hi td{background:color-mix(in srgb,var(--amber) 9%,transparent)}
+.note{font-size:14px;color:var(--muted)}
+ol.steps{padding-inline-start:22px}ol.steps li{margin-bottom:14px}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);font-weight:650;text-decoration:none;padding:13px 22px;border-radius:12px;margin:6px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;color:var(--fg);font-weight:600}details p{margin:10px 0 0}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line);margin-inline-start:8px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font:15px/1.8 system-ui,"Segoe UI",Heebo,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--fg)}
+code,kbd{font:.9em ui-monospace,Menlo,Consolas,monospace;color:var(--fg)}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;background:var(--card)}
+td code{white-space:nowrap}
+.cards{list-style:none;padding:0;margin:20px 0}.cards li{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 18px;margin:0 0 12px}.cards a{font-weight:650;font-size:18px}.cards p{margin:4px 0 0;font-size:15.5px}
+a:focus-visible,summary:focus-visible,.tw:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:4px}
+.nb{white-space:nowrap}
+.skip{position:absolute;inset-inline-start:-9999px}.skip:focus{position:static;display:inline-block;margin:8px 0}
+</style>
+</head>
+<body><a class="skip" href="#top">Skip to the text</a><main>
+<nav><a href="../">Candlepage</a><a class="lang" href="../he/hebrew-pdf/" hreflang="he" lang="he">עברית</a></nav>
+<div class="crumb"><a href="../">Candlepage</a> › <bdi>Hebrew PDFs</bdi></div>
+
+<h1 id="top">Reading Hebrew PDFs in Chrome and Edge</h1>
+<p class="lead">Hebrew PDFs usually look fine and then misbehave the moment you use them: a search finds nothing, a copied line comes out scrambled, and a form field starts on the wrong side. This page lists what Candlepage does about each of these, how it was tested, and what it still gets wrong.</p>
+<p class="meta">By Ben Meitav, developer of Candlepage · Updated <time datetime="2027-01-01">1 January 2027</time></p>
+
+<div class="quick"><p><strong>Short answer:</strong> Candlepage is a free extension for Chrome and Edge that supports Hebrew PDFs. It puts right-to-left lines back into reading order, so you can search, select and copy Hebrew mixed with numbers, brackets and English. Hebrew typed into form fields starts on the right and can be read in the saved copy. The interface is available in Hebrew. It does <strong>not</strong> turn scanned Hebrew pages into text.</p></div>
+
+<div class="toc" role="navigation" aria-label="On this page"><strong>On this page</strong><ol>
+<li><a href="#what">What works with Hebrew PDFs</a></li>
+<li><a href="#test">The test, so you can repeat it</a></li>
+<li><a href="#forms">Hebrew forms</a></li>
+<li><a href="#limits">Known limits</a></li>
+<li><a href="#start">Start reading</a></li>
+<li><a href="#faq">Questions</a></li>
+</ol></div>
+<figure><img src="../img/pages/hebrew-pdf-dark-en.webp" width="1280" height="900" alt="A Hebrew PDF open in Candlepage with a dark page: a heading, two paragraphs that mix Hebrew, English, numbers and brackets, a bar chart in its printed colours and a table">
+<figcaption>The test page below, open in Candlepage 3.22.97. The chart keeps its printed colours.</figcaption></figure>
+<h2 id="what">What works with Hebrew PDFs</h2>
+<div class="tw" tabindex="0" role="region" aria-label="Hebrew PDFs"><table><thead><tr><th scope="col">What you do</th><th scope="col">In Candlepage</th><th scope="col">Good to know</th></tr></thead><tbody>
+<tr><td>Search (Ctrl+F)</td><td class="y">Works</td><td>Finds phrases with numbers, brackets and vowel points (niqqud). The PDF has to contain text.</td></tr>
+<tr><td>Copy and paste</td><td class="y">Works</td><td>Lines keep their reading order. A full stop after an English word at the end of a line can move, see <a href="#limits">limits</a>.</td></tr>
+<tr><td>Select with the mouse</td><td class="y">Works</td><td>Selection follows reading order. Double-click takes one word, triple-click the whole line.</td></tr>
+<tr><td>Fill in a form</td><td class="y">Works</td><td>Hebrew starts at the right of the field on screen, in print and in the saved copy.</td></tr>
+<tr><td>Type on the page</td><td class="y">Works</td><td>Hebrew you add shows in the saved copy in Chrome and other PDF viewers.</td></tr>
+<tr><td>Read on a dark page</td><td class="y">Works</td><td>The page goes dark and photos keep their colours. <a href="../articles/dark-pdf-keep-images/">How pictures are handled</a>.</td></tr>
+<tr><td>Interface in Hebrew</td><td class="y">Yes</td><td>Right-to-left layout. Switch language in the extension window.</td></tr>
+<tr><td>Scanned Hebrew page</td><td class="n">No text</td><td>You can read it on a dark page, but not search or copy it. <a href="../articles/scanned-pdf-private/">What to use instead</a>.</td></tr>
+</tbody></table></div>
+
+<h2 id="test">The test, so you can repeat it</h2>
+<p>A claim like "supports Hebrew" is easy to make, so here is a file. <a href="../rtl-pdf/test/hebrew-test.pdf">Download the one-page Hebrew test PDF</a> (20 KB). It mixes Hebrew with years in brackets, a product name in English, decimals, percentages and a small table. Open it in any viewer and search for these:</p>
+<ul>
+<li><bdi lang="he" dir="rtl">(2019 עד 2026)</bdi></li>
+<li><bdi lang="he" dir="rtl">גרסה 11 אינה נדרשת</bdi></li>
+<li><bdi lang="he" dir="rtl">קובצי PDF בדפדפן</bdi></li>
+<li><bdi lang="he" dir="rtl">חוקרים</bdi></li>
+</ul>
+<p>In Candlepage 3.22.97 each phrase was found once, which is how often it appears. Then select everything, copy, and paste into an empty document. This is the first sentence as it came out:</p>
+<pre dir="rtl" lang="he">המאמר סוקר 24 מחקרים (2019 עד 2026) על קריאה ממסך בתאורה</pre>
+<p>The same file was also read with the text engines that Chrome and Firefox are built on. They kept the letters but moved numbers, brackets and English words. The <a href="../rtl-pdf/#results">side-by-side results</a> are on the right-to-left page, together with the Arabic version.</p>
+<p class="note">Tested on 1 January 2027 with the code of version 3.22.97 in Chromium 158. This is one page made for testing. A PDF produced by other software can behave differently, and if yours does, I would like to see it.</p>
+
+<h2 id="forms">Hebrew forms</h2>
+<p>Many Israeli forms are fillable PDFs, and the usual complaints are text that starts on the left, brackets that turn around and letters that come out backwards after saving. In Candlepage a Hebrew line starts at the right, fields with a box for each letter keep their spaces, and the saved copy carries its own Hebrew letters so that other viewers can show them. There is a full walk-through in <a href="../articles/fill-hebrew-form/">how to fill in a Hebrew PDF form in the browser</a>.</p>
+
+<h2 id="limits">Known limits</h2>
+<ul>
+<li><strong>Scans.</strong> Text recognition in Candlepage is in English and reads page numbers, a contents page and equations you mark. It does not read Hebrew and does not make a scan searchable.</li>
+<li><strong>Full stop after an English word.</strong> When a Hebrew line ends with an English word, the full stop can land before that word in copied text.</li>
+<li><strong>Long fields that mix Hebrew and English.</strong> In a field with several lines, Apple's Preview can show one of the lines on the other side.</li>
+<li><strong>Editing again in another viewer.</strong> If you fill a field here and then change it in Chrome's own viewer, Chrome redraws the field its own way and Hebrew can turn around.</li>
+<li><strong>Formulas inside Hebrew text.</strong> Some papers store them in an order that can't be fully repaired.</li>
+</ul>
+
+<h2 id="start">Start reading</h2>
+<ol class="steps">
+<li>Add Candlepage from the <a href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">Chrome Web Store</a> or <a href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">Microsoft Edge Add-ons</a>. It is free and needs no account.</li>
+<li>Open any PDF link. For files on your computer, allow access once: <a href="../docs/#local">how to do it</a>.</li>
+<li>To switch the interface to Hebrew, open the extension window and choose עברית.</li>
+</ol>
+
+<h2 id="faq">Questions</h2>
+<details><summary>Is there a PDF reader for Chrome that supports Hebrew?</summary><p>Yes. Candlepage opens PDFs in Chrome and Edge, puts Hebrew lines into reading order for search, selection and copying, and has a Hebrew interface. Hebrew Reader is another extension, aimed at studying Hebrew, with vowel points, a dictionary and read-aloud.</p></details>
+<details><summary>Why does search find nothing in my Hebrew PDF?</summary><p>Either the page is a scan and holds no text at all, or the text is stored in a different order from the one you type. Try to select a word with the mouse: if nothing is selected, it is a scan. Candlepage tells you when a page is only a picture.</p></details>
+<details><summary>Does Candlepage recognise Hebrew in scanned PDFs?</summary><p>No. Its offline text recognition is in English and is used for page numbers, contents pages and equations. For scans, try text recognition in Chrome itself or in Acrobat, and check the result.</p></details>
+<details><summary>Does it support vowel points (niqqud)?</summary><p>Yes, for search and copying, in PDFs that contain the points as text.</p></details>
+<p><a class="btn" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">Add Candlepage to Chrome, free</a> <a class="btn ghost" href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">Add to Microsoft Edge</a></p>
+
+<footer><a href="../">Candlepage home</a> · <a href="../docs/">Documentation</a> · <a href="../rtl-pdf/">Right-to-left PDFs</a> · <a href="../compare/">Comparison</a> · <a href="../articles/">Guides</a> · <a href="../pdf-dark-mode/">PDF dark mode</a> · <a href="../faq/">FAQ</a> · <a href="../permissions/">Permissions</a> · <a href="../watch/">Video</a> · <a href="../whats-new/">What's new</a> · <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">Privacy policy</a> · <a href="../he/hebrew-pdf/" hreflang="he" lang="he">עברית</a></footer>
+</main></body></html>

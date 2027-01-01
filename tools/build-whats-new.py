@@ -48,7 +48,7 @@ T = {
 }
 
 CSS = """
-:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#b86f06;--ink:#fff;--soft:rgba(184,111,6,.1)}
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#9c5c00;--ink:#fff;--soft:rgba(184,111,6,.1)}
 @media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--soft:rgba(242,167,59,.12)}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}

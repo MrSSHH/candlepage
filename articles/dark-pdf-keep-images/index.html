@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Dark Mode That Doesn&#x27;t Invert Images: How It Works and What to Use</title>
+<meta name="description" content="Why most PDF dark modes turn photos into negatives, what a viewer must do to keep images in their original colours, the hard cases, and the extensions that say they do it.">
+<link rel="canonical" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/">
+<link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/">
+<link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/dark-pdf-keep-images/">
+<link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/">
+<link rel="icon" href="../../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Candlepage"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="PDF dark mode that doesn&#x27;t invert images">
+<meta property="og:description" content="Why most PDF dark modes turn photos into negatives, what a viewer must do to keep images in their original colours, the hard cases, and the extensions that say they do it.">
+<meta property="og:url" content="https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/">
+<meta property="og:image" content="https://mrsshh.github.io/candlepage/img/s-2-pictures-en.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/#article","headline":"PDF dark mode that doesn't invert images","description":"Why most PDF dark modes turn photos into negatives, what a viewer must do to keep images in their original colours, the hard cases, and the extensions that say they do it.","inLanguage":"en","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","@id":"https://mrsshh.github.io/candlepage/#ben","name":"Ben Meitav"},"publisher":{"@id":"https://mrsshh.github.io/candlepage/#org"},"image":"https://mrsshh.github.io/candlepage/img/s-2-pictures-en.webp","mainEntityOfPage":"https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/","about":{"@id":"https://mrsshh.github.io/candlepage/#app"}},{"@type":"FAQPage","@id":"https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"How do I read a PDF in dark mode without inverting the images?","acceptedAnswer":{"@type":"Answer","text":"Use a reader that colours the page and the pictures separately. In Chrome or Edge, install Candlepage and open the PDF. In its Auto and All modes photos keep their original colours."}},{"@type":"Question","name":"Why do the colours in my chart change in dark mode?","acceptedAnswer":{"@type":"Answer","text":"The tool inverts the page, so each colour becomes its opposite. Use a mode that keeps pictures."}},{"@type":"Question","name":"Does Chrome have a setting for this?","acceptedAnswer":{"@type":"Answer","text":"Chrome has no regular setting that darkens the PDF page itself."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Candlepage","item":"https://mrsshh.github.io/candlepage/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mrsshh.github.io/candlepage/articles/"},{"@type":"ListItem","position":3,"name":"Dark pages, real pictures","item":"https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/"}]},{"@type":"Organization","@id":"https://mrsshh.github.io/candlepage/#org","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","logo":{"@type":"ImageObject","url":"https://mrsshh.github.io/candlepage/img/icon-512.png","width":512,"height":512}},{"@type":"SoftwareApplication","@id":"https://mrsshh.github.io/candlepage/#app","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Microsoft Edge","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+<style>
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#9c5c00;--ink:#fff;--good:#2f7d4f;--bad:#b3422e;--mid:#8a6a12}
+@media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--good:#6cc58f;--bad:#f08a76;--mid:#e3c068}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}
+main{max-width:760px;margin:0 auto;padding:28px 0 64px}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:12px}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav .lang{color:var(--amber);font-weight:500}
+.crumb{font-size:14px;color:var(--muted);margin:22px 0 0}.crumb a{color:var(--muted)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:10px 0 14px;letter-spacing:-.02em}
+h2{font-size:clamp(23px,4.4vw,30px);line-height:1.2;margin:52px 0 12px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:19px;margin:26px 0 6px}
+p,li{color:var(--muted)}p{margin:0 0 14px}strong{color:var(--fg)}
+a{color:var(--amber)}
+.lead{font-size:19px;color:var(--fg);opacity:.85}
+.meta{font-size:14px;color:var(--muted);margin-bottom:22px}
+.quick{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--amber);border-radius:12px;padding:16px 18px;margin:22px 0}
+.quick p{margin:0;color:var(--fg)}
+.toc{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0;font-size:15.5px}
+.toc ol{margin:6px 0 0;padding-inline-start:20px;columns:2;column-gap:28px}.toc li{margin:3px 0;break-inside:avoid}
+@media (max-width:560px){.toc ol{columns:1}}
+figure{margin:20px 0 28px}figure img,figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.tw{overflow-x:auto;margin:16px 0 8px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);color:var(--fg);font-weight:650}tr:last-child td{border-bottom:0}
+td:first-child{color:var(--fg);font-weight:600}
+.y{color:var(--good);font-weight:650}.n{color:var(--bad);font-weight:650}.m{color:var(--mid);font-weight:650}
+tr.hi td{background:color-mix(in srgb,var(--amber) 9%,transparent)}
+.note{font-size:14px;color:var(--muted)}
+ol.steps{padding-inline-start:22px}ol.steps li{margin-bottom:14px}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);font-weight:650;text-decoration:none;padding:13px 22px;border-radius:12px;margin:6px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;color:var(--fg);font-weight:600}details p{margin:10px 0 0}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line);margin-inline-start:8px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font:15px/1.8 system-ui,"Segoe UI",Heebo,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--fg)}
+code,kbd{font:.9em ui-monospace,Menlo,Consolas,monospace;color:var(--fg)}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;background:var(--card)}
+td code{white-space:nowrap}
+.cards{list-style:none;padding:0;margin:20px 0}.cards li{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 18px;margin:0 0 12px}.cards a{font-weight:650;font-size:18px}.cards p{margin:4px 0 0;font-size:15.5px}
+a:focus-visible,summary:focus-visible,.tw:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:4px}
+.nb{white-space:nowrap}
+.skip{position:absolute;inset-inline-start:-9999px}.skip:focus{position:static;display:inline-block;margin:8px 0}
+</style>
+</head>
+<body><a class="skip" href="#top">Skip to the text</a><main>
+<nav><a href="../../">Candlepage</a><a class="lang" href="../../he/articles/dark-pdf-keep-images/" hreflang="he" lang="he">עברית</a></nav>
+<div class="crumb"><a href="../../">Candlepage</a> › <a href="../../articles/">Guides</a> › <bdi>Dark pages, real pictures</bdi></div>
+
+<h1 id="top">PDF dark mode that doesn't invert images</h1>
+<p class="lead">You turn a PDF dark and the text is easy on the eyes, but the photo on page 3 looks like a film negative and the red line in the chart is now cyan. It doesn't have to be that way.</p>
+<p class="meta">By Ben Meitav, developer of Candlepage · Updated <time datetime="2027-01-01">1 January 2027</time></p>
+
+<div class="quick"><p><strong>Short answer:</strong> choose a tool that colours the page and the pictures separately instead of inverting everything. In Chrome and Edge, Candlepage, True Dark Mode for PDF Viewer and PDF Dark Reader say they keep pictures. Candlepage also turns white screenshots and scanned pages dark while photos keep their colours.</p></div>
+
+<div class="toc" role="navigation" aria-label="On this page"><strong>On this page</strong><ol>
+<li><a href="#invert">Why pictures turn into negatives</a></li>
+<li><a href="#cases">Keeping every picture isn't the whole answer</a></li>
+<li><a href="#test">Test any tool with three pages</a></li>
+<li><a href="#faq">Questions</a></li>
+</ol></div>
+<figure><img src="../../img/s-2-pictures-en.webp" width="1280" height="800" alt="The picture colours chooser in Candlepage with Off, Auto and All and a preview of the open PDF">
+<figcaption>Three ways to treat pictures, with a preview from your own PDF.</figcaption></figure>
+<h2 id="invert">Why pictures turn into negatives</h2>
+<p>The quick way to darken a page is to invert it. White becomes black, and every other colour becomes its opposite: blue sky turns orange, faces turn blue. Some tools then turn the hues back by half a circle. That makes a chart look closer to the original, but light and dark are still swapped, so a face stays a negative.</p>
+<p>A browser extension that lays a filter over the finished page can't do better, because by then the page is one flat image. The pictures have to be told apart earlier, while the page is being drawn.</p>
+
+<h2 id="cases">Keeping every picture isn't the whole answer</h2>
+<p>PDFs are full of pictures that aren't photos, and each calls for something else:</p>
+<div class="tw" tabindex="0" role="region" aria-label="Dark pages, real pictures"><table><thead><tr><th scope="col">Picture</th><th scope="col">What you want at night</th><th scope="col">Candlepage in Auto</th></tr></thead><tbody>
+<tr><td>Photo, painting, book cover</td><td>Original colours</td><td>Kept</td></tr>
+<tr><td>Chart on a white background</td><td>Colours you can match to the key</td><td>Colours kept</td></tr>
+<tr><td>Screenshot of a white program window</td><td>Dark, like the program's own dark look</td><td>Turned dark</td></tr>
+<tr><td>Black line drawing</td><td>Light lines on dark</td><td>Turned light</td></tr>
+<tr><td>Scanned page</td><td>Dark paper, light letters</td><td>Turned dark</td></tr>
+<tr><td>QR code or barcode</td><td>Still scannable</td><td>Kept as printed, or made light</td></tr>
+</tbody></table></div>
+<p>A program has to guess which is which, and no guess is right every time. A pale photo can look like a screenshot, and a colourful drawing can look like a photo. That is why there are two other modes: <strong>All</strong> keeps pictures as printed, apart from scanned pages and see-through drawings, and <strong>Off</strong> inverts everything.</p>
+
+<h2 id="test">Test any tool with three pages</h2>
+<ol class="steps">
+<li>A page with a face. Inverted faces are obvious at once.</li>
+<li>A chart with a colour key. Check that the lines still match the key.</li>
+<li>A scanned page or a white screenshot. Does it stay a bright rectangle in the dark?</li>
+</ol>
+<p>You can try the three modes of Candlepage in the <a href="../../#tryit">live demo</a> before you install anything, and see other tools in the <a href="../../compare/">comparison</a>.</p>
+<p class="note">I build Candlepage, so read this page with that in mind. Where another tool is the better choice, it says so.</p>
+
+<h2 id="faq">Questions</h2>
+<details><summary>How do I read a PDF in dark mode without inverting the images?</summary><p>Use a reader that colours the page and the pictures separately. In Chrome or Edge, install Candlepage and open the PDF. In its Auto and All modes photos keep their original colours.</p></details>
+<details><summary>Why do the colours in my chart change in dark mode?</summary><p>The tool inverts the page, so each colour becomes its opposite. Use a mode that keeps pictures.</p></details>
+<details><summary>Does Chrome have a setting for this?</summary><p>Chrome has no regular setting that darkens the PDF page itself.</p></details>
+<p><a class="btn" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">Add Candlepage to Chrome, free</a> <a class="btn ghost" href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">Add to Microsoft Edge</a></p>
+
+<footer><a href="../../">Candlepage home</a> · <a href="../../docs/">Documentation</a> · <a href="../../hebrew-pdf/">Hebrew PDFs</a> · <a href="../../rtl-pdf/">Right-to-left PDFs</a> · <a href="../../compare/">Comparison</a> · <a href="../../articles/">Guides</a> · <a href="../../pdf-dark-mode/">PDF dark mode</a> · <a href="../../faq/">FAQ</a> · <a href="../../permissions/">Permissions</a> · <a href="../../watch/">Video</a> · <a href="../../whats-new/">What's new</a> · <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">Privacy policy</a> · <a href="../../he/articles/dark-pdf-keep-images/" hreflang="he" lang="he">עברית</a></footer>
+</main></body></html>

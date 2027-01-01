@@ -18,19 +18,19 @@
 <meta name="color-scheme" content="light dark">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Article","@id":"https://mrsshh.github.io/candlepage/pdf-dark-mode/#article","headline":"PDF dark mode: every way to read PDFs in dark mode","description":"What Chrome, Edge and Firefox can do for dark PDFs, why photos turn into negatives, dark mode for scanned and local PDFs, and how to keep pictures in colour.","inLanguage":"en","datePublished":"2026-12-03","dateModified":"2026-12-03","author":{"@type":"Person","name":"Ben Meitav"},"publisher":{"@type":"Organization","name":"Candlepage","logo":{"@type":"ImageObject","url":"https://mrsshh.github.io/candlepage/img/icon-512.png"}},"image":"https://mrsshh.github.io/candlepage/img/s-1-dark-mode-en.webp","mainEntityOfPage":"https://mrsshh.github.io/candlepage/pdf-dark-mode/"},
+{"@type":"Article","@id":"https://mrsshh.github.io/candlepage/pdf-dark-mode/#article","headline":"PDF dark mode: every way to read PDFs in dark mode","description":"What Chrome, Edge and Firefox can do for dark PDFs, why photos turn into negatives, dark mode for scanned and local PDFs, and how to keep pictures in colour.","inLanguage":"en","datePublished":"2026-12-03","dateModified":"2027-01-01","author":{"@type":"Person","name":"Ben Meitav"},"publisher":{"@type":"Organization","name":"Candlepage","logo":{"@type":"ImageObject","url":"https://mrsshh.github.io/candlepage/img/icon-512.png"}},"image":"https://mrsshh.github.io/candlepage/img/s-1-dark-mode-en.webp","mainEntityOfPage":"https://mrsshh.github.io/candlepage/pdf-dark-mode/"},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Candlepage","item":"https://mrsshh.github.io/candlepage/"},{"@type":"ListItem","position":2,"name":"PDF dark mode","item":"https://mrsshh.github.io/candlepage/pdf-dark-mode/"}]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Does Chrome have a dark mode for PDFs?","acceptedAnswer":{"@type":"Answer","text":"Not as a regular setting. Chrome's dark theme darkens the toolbar around a PDF, but the page itself stays white. Some Chrome versions include an experimental flag for it, but its name changes between versions and it can disappear. An extension that opens PDFs in a dark viewer is the reliable way."}},
 {"@type":"Question","name":"Why do photos look like negatives in PDF dark mode?","acceptedAnswer":{"@type":"Answer","text":"Most PDF dark modes invert every pixel: white becomes black, but every colour flips too, so photos and charts turn into negatives. A viewer that darkens the page and text but leaves pictures alone avoids this."}},
 {"@type":"Question","name":"Can I use dark mode for PDF files saved on my computer?","acceptedAnswer":{"@type":"Answer","text":"Yes. Chrome blocks extensions from local files by default, so you turn on 'Allow access to file URLs' for the extension once in chrome://extensions. Candlepage shows a short guide and reopens your file in dark mode as soon as you switch it on."}},
-{"@type":"Question","name":"Does dark mode work on scanned PDFs?","acceptedAnswer":{"@type":"Answer","text":"A scanned page is a photo of paper, so simple dark modes either leave it white or turn it into a negative. Candlepage can darken scans while keeping real photos in colour, and its offline text recognition makes scanned text selectable."}},
+{"@type":"Question","name":"Does dark mode work on scanned PDFs?","acceptedAnswer":{"@type":"Answer","text":"A scanned page is a photo of paper, so simple dark modes either leave it white or turn it into a negative. Candlepage can darken scans while keeping real photos in colour. It reads printed page numbers and the contents page, but does not turn scanned text into selectable text. For that, Chrome's own PDF viewer can recognise text in scans on your device."}},
 {"@type":"Question","name":"Is dark mode better for your eyes?","acceptedAnswer":{"@type":"Answer","text":"Research does not show that dark mode is healthier in general. Many people find a dark page more comfortable in a dim room at night, and keeping screen brightness close to the room's light matters most."}},
 {"@type":"Question","name":"Is Candlepage free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free, needs no account and shows no ads. PDFs are processed on your own computer and are never uploaded."}}
 ]}]}
 </script>
 <style>
-:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#b86f06;--ink:#fff;--good:#2f7d4f;--bad:#b3422e;--mid:#8a6a12}
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#9c5c00;--ink:#fff;--good:#2f7d4f;--bad:#b3422e;--mid:#8a6a12}
 @media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--good:#6cc58f;--bad:#f08a76;--mid:#e3c068}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}
@@ -82,7 +82,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 
 <h1>PDF dark mode: every way to read PDFs in the dark</h1>
 <p class="lead">Switching your browser to dark mode darkens everything except the thing you're actually reading: the PDF page stays bright white. Here's what each browser can really do about it, what the common tricks break, and how to get a dark page that keeps photos and charts in their real colours.</p>
-<p class="meta">By Ben Meitav, developer of Candlepage · Updated <time datetime="2026-12-03">3 December 2026</time> · <a href="#updates">What's new</a></p>
+<p class="meta">By Ben Meitav, developer of Candlepage · Updated <time datetime="2027-01-01">1 January 2027</time> · <a href="#updates">What's new</a></p>
 
 <div class="quick"><p><strong>Quick answer:</strong> Chrome and Edge have no built-in dark mode for the PDF page itself, only for the toolbar around it. To read PDFs in dark mode, either invert the colours of your whole screen (photos turn into negatives) or open PDFs in a viewer that darkens the page but not the pictures, such as the free <a href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">Candlepage extension</a>.</p></div>
 
@@ -131,8 +131,8 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 <p>The quickest way to make a page dark is to invert it: every white pixel becomes black, and every other colour flips to its opposite too. Text looks fine, but a sunset turns blue-green, faces look like film negatives and a bar chart's colours swap meaning.</p>
 <p>The better approach treats the page and the pictures separately: the background and text get dark colours, and photos stay as they were printed. Pictures that are themselves white, like a screenshot of a light app or a scanned diagram, are the tricky case, which is why Candlepage lets you choose:</p>
 <ul>
-<li><strong>All</strong> (default): every picture keeps its real colours.</li>
-<li><strong>Auto</strong>: real photos keep their colours, while light screenshots, diagrams and scans are turned dark too.</li>
+<li><strong>Auto</strong> (new users start here): real photos keep their colours, while light screenshots, line drawings and scans are turned dark too.</li>
+<li><strong>All</strong>: pictures stay as printed, apart from scanned pages and see-through drawings.</li>
 <li><strong>Off</strong>: the classic invert, for when you want everything dark.</li>
 </ul>
 <figure><img src="../img/s-2-pictures-en.webp" width="1280" height="800" alt="Choosing how pictures look in dark mode: Off, Auto or All, with a live preview from the open PDF" loading="lazy">
@@ -140,7 +140,8 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 
 <h2 id="scanned">Dark mode for scanned PDFs</h2>
 <p>A scanned book is a stack of photos of paper. Simple dark modes either leave those photos bright white or flip them into negatives, and the text can't be selected because it's just pixels.</p>
-<p>Candlepage handles scans in two ways. In <em>Auto</em> mode it turns the paper dark while keeping real photos in colour. Its offline text recognition reads the scan on your own computer, so you can select, copy and search the text. It also reads the book's printed page numbers (including i, ii, iii in the front pages) and rebuilds a clickable chapter list from the contents page.</p>
+<p>Candlepage handles scans in two ways. In <em>Auto</em> mode it turns the paper dark while keeping real photos in colour. It also reads the book's printed page numbers on your own computer (including i, ii, iii in the front pages) and rebuilds a clickable chapter list from the contents page.</p>
+<p>It doesn't turn the scan into text you can select or search. Chrome's own viewer <a href="https://support.google.com/chrome/answer/16215622">can recognise text in scans</a> on your device, and there are free tools that make a searchable copy: see <a href="../articles/scanned-pdf-private/">scanned PDFs without uploading them</a>.</p>
 <figure><img src="../img/s-4-ocr-en.webp" width="1280" height="800" alt="A scanned book in dark mode with its real page numbers and a chapter list rebuilt from the contents page" loading="lazy">
 <figcaption>A scanned book with real page numbers and chapters, read on the device.</figcaption></figure>
 
@@ -154,7 +155,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 <p>Candlepage shows these steps the first time you open a local PDF, and reopens the file in dark mode as soon as you flip the switch.</p>
 
 <h2 id="rtl">Hebrew and right-to-left PDFs</h2>
-<p>Hebrew and Arabic PDFs have a problem that dark mode tools usually ignore: many PDFs store right-to-left lines in the wrong order, so selecting a line with the mouse grabs the wrong half, and copied text comes out backwards. Candlepage puts each line back into reading order, keeps brackets the right way round, and makes double-click select one word, including lines that mix Hebrew, English and maths. The whole interface is available in Hebrew too.</p>
+<p>Hebrew and Arabic PDFs have a problem that dark mode tools usually ignore: many PDFs store right-to-left lines in the wrong order, so selecting a line with the mouse grabs the wrong half, and copied text comes out backwards. Candlepage puts each line back into reading order, keeps brackets the right way round, and makes double-click select one word, including lines that mix Hebrew, English and maths. The whole interface is available in Hebrew too. Details, a test file and known limits: <a href="../hebrew-pdf/">Hebrew PDFs</a> and <a href="../rtl-pdf/">right-to-left support</a>.</p>
 
 <h2 id="eyes">Is dark mode better for your eyes?</h2>
 <p>Research doesn't show that dark mode is healthier in general, and in bright rooms dark text on light pages is often easier to read. Where dark mode helps is comfort in a dim room at night, when a white page is the brightest thing you can see. Whichever you use, keeping your screen's brightness close to the light in the room makes the biggest difference. That's why Candlepage switches between dark and light in one click.</p>
@@ -163,7 +164,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 <ol class="steps">
 <li>Add <a href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">Candlepage</a> from the Chrome Web Store, or from <a href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">Microsoft Edge Add-ons</a>.</li>
 <li>Click any PDF link. It opens in the dark viewer.</li>
-<li>Pick how pictures look: All, Auto or Off. You can change it any time.</li>
+<li>Pick how pictures look: Auto, All or Off. You can change it any time.</li>
 </ol>
 <figure><video controls muted playsinline preload="none" poster="../img/poster-en.webp" width="1280" height="720"><source src="../img/promo-en.mp4" type="video/mp4"></video>
 <figcaption>24 seconds: one click to dark mode, true-colour pictures, and calculating a formula with a right-click.</figcaption></figure>
@@ -174,9 +175,9 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 <details><summary>Does Chrome have a dark mode for PDFs?</summary><p>Not as a regular setting. Chrome's dark theme darkens the toolbar, but the page stays white. Some versions have an experimental flag for it, but it's hidden and can change or disappear. An extension that opens PDFs in a dark viewer is the reliable way.</p></details>
 <details><summary>Why do photos look like negatives in PDF dark mode?</summary><p>Because most dark modes invert every pixel. A viewer that darkens the page and text but leaves pictures alone keeps their real colours.</p></details>
 <details><summary>Can I use dark mode for PDF files saved on my computer?</summary><p>Yes, after turning on "Allow access to file URLs" for the extension once. Candlepage walks you through it.</p></details>
-<details><summary>Does it work on scanned PDFs?</summary><p>Yes. Auto mode darkens the paper and keeps photos in colour, and offline text recognition makes the text selectable.</p></details>
+<details><summary>Does it work on scanned PDFs?</summary><p>Yes. Auto mode darkens the paper and keeps photos in colour. It doesn't make scanned text selectable.</p></details>
 <details><summary>Is dark mode better for your eyes?</summary><p>Not in general, but many people find it more comfortable in a dim room at night. Matching screen brightness to the room matters most.</p></details>
-<details><summary>Is Candlepage free? Does it upload my PDFs?</summary><p>It's free, with no account and no ads. PDFs are processed on your own computer and never uploaded. Anonymous usage counts and error reports are opt-in, and never include file names or page text. See the <a href="../privacy.html">privacy policy</a>.</p></details>
+<details><summary>Is Candlepage free? Does it upload my PDFs?</summary><p>It's free, with no account and no ads. PDFs are processed on your own computer and never uploaded. Anonymous usage counts and error reports are opt-in, and never include file names or page text. See the <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">privacy policy</a>.</p></details>
 
 <h2 id="updates">Updates</h2>
 <p>What changed in Candlepage, newest first. This list grows with every release. For every change in every version, see <a href="../whats-new/">What's new</a>.</p>
@@ -208,12 +209,12 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 <h3>The features most people use</h3>
 <ul>
 <li>Picture modes: All, Auto and Off, with a live preview and settings per PDF.</li>
-<li>Offline text recognition for scanned books, with real page numbers and rebuilt chapters.</li>
+<li>Scanned books: real page numbers and rebuilt chapters, read on your computer.</li>
 <li>PDF Radar: lists every PDF on a web page and opens it in dark mode.</li>
 <li>Maths tools: a calculator, graphs and saved formulas.</li>
 <li>Brightness, contrast, sepia and custom background colours.</li>
 </ul></li>
 </ol>
 
-<footer><a href="../">Candlepage home</a> · <a href="../whats-new/">What's new</a> · <a href="../guide/pdf-dark-mode-chrome.html">Step-by-step guide</a> · <a href="../privacy.html">Privacy policy</a> · <a href="../he/pdf-dark-mode/" hreflang="he" lang="he">מצב כהה ל-PDF בעברית</a></footer>
+<footer><a href="../">Candlepage home</a> · <a href="../docs/">Documentation</a> · <a href="../hebrew-pdf/">Hebrew PDFs</a> · <a href="../compare/">Comparison</a> · <a href="../articles/">Guides</a> · <a href="../faq/">FAQ</a> · <a href="../permissions/">Permissions</a> · <a href="../whats-new/">What's new</a> · <a href="../guide/pdf-dark-mode-chrome.html">Step-by-step guide</a> · <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">Privacy policy</a> · <a href="../he/pdf-dark-mode/" hreflang="he" lang="he">מצב כהה ל-PDF בעברית</a></footer>
 </main></body></html>

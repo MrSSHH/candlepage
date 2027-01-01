@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candlepage בטוח? כל ההרשאות, ומה נשאר על המחשב שלכם</title>
+<meta name="description" content="למה תוסף ה-PDF של Candlepage מבקש גישה לכל האתרים, למה משמשת כל הרשאה ב-Chrome, מה יכול להישלח ומתי, ואיך מצמצמים את הגישה.">
+<link rel="canonical" href="https://mrsshh.github.io/candlepage/he/permissions/">
+<link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/permissions/">
+<link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/permissions/">
+<link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/permissions/">
+<link rel="icon" href="../../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Candlepage"><meta property="og:locale" content="he_IL">
+<meta property="og:title" content="פרטיות והרשאות, אחת אחת">
+<meta property="og:description" content="למה תוסף ה-PDF של Candlepage מבקש גישה לכל האתרים, למה משמשת כל הרשאה ב-Chrome, מה יכול להישלח ומתי, ואיך מצמצמים את הגישה.">
+<meta property="og:url" content="https://mrsshh.github.io/candlepage/he/permissions/">
+<meta property="og:image" content="https://mrsshh.github.io/candlepage/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mrsshh.github.io/candlepage/he/permissions/#article","headline":"פרטיות והרשאות, אחת אחת","description":"למה תוסף ה-PDF של Candlepage מבקש גישה לכל האתרים, למה משמשת כל הרשאה ב-Chrome, מה יכול להישלח ומתי, ואיך מצמצמים את הגישה.","inLanguage":"he","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","@id":"https://mrsshh.github.io/candlepage/#ben","name":"Ben Meitav"},"publisher":{"@id":"https://mrsshh.github.io/candlepage/#org"},"image":"https://mrsshh.github.io/candlepage/img/og.jpg","mainEntityOfPage":"https://mrsshh.github.io/candlepage/he/permissions/","about":{"@id":"https://mrsshh.github.io/candlepage/#app"}},{"@type":"FAQPage","@id":"https://mrsshh.github.io/candlepage/he/permissions/#faq","inLanguage":"he","mainEntity":[{"@type":"Question","name":"למה קורא PDF צריך גישה לכל האתרים?","acceptedAnswer":{"@type":"Answer","text":"כי קובצי PDF נמצאים בכל האתרים. בלי זה התוסף לא היה יכול לפתוח קובץ מאתר שלא אישרתם מראש. אפשר להגביל אותו בדפדפן לאתרים שתבחרו."}},{"@type":"Question","name":"Candlepage עוקב אחריי?","acceptedAnswer":{"@type":"Answer","text":"לא. אין בו פרסומות או כלי מעקב חיצוניים. יש ספירת שימוש אנונימית, והיא כבויה עד שתפעילו אותה."}},{"@type":"Question","name":"קוד המקור פתוח?","acceptedAnswer":{"@type":"Answer","text":"לא. הקורא בנוי על PDF.js שהוא קוד פתוח, אבל הקוד של Candlepage עצמו לא פורסם כקוד פתוח."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Candlepage","item":"https://mrsshh.github.io/candlepage/he/"},{"@type":"ListItem","position":2,"name":"פרטיות והרשאות","item":"https://mrsshh.github.io/candlepage/he/permissions/"}]},{"@type":"Organization","@id":"https://mrsshh.github.io/candlepage/#org","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","logo":{"@type":"ImageObject","url":"https://mrsshh.github.io/candlepage/img/icon-512.png","width":512,"height":512}},{"@type":"SoftwareApplication","@id":"https://mrsshh.github.io/candlepage/#app","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/he/","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Microsoft Edge","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+<style>
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#9c5c00;--ink:#fff;--good:#2f7d4f;--bad:#b3422e;--mid:#8a6a12}
+@media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--good:#6cc58f;--bad:#f08a76;--mid:#e3c068}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}
+main{max-width:760px;margin:0 auto;padding:28px 0 64px}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:12px}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav .lang{color:var(--amber);font-weight:500}
+.crumb{font-size:14px;color:var(--muted);margin:22px 0 0}.crumb a{color:var(--muted)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:10px 0 14px;letter-spacing:-.02em}
+h2{font-size:clamp(23px,4.4vw,30px);line-height:1.2;margin:52px 0 12px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:19px;margin:26px 0 6px}
+p,li{color:var(--muted)}p{margin:0 0 14px}strong{color:var(--fg)}
+a{color:var(--amber)}
+.lead{font-size:19px;color:var(--fg);opacity:.85}
+.meta{font-size:14px;color:var(--muted);margin-bottom:22px}
+.quick{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--amber);border-radius:12px;padding:16px 18px;margin:22px 0}
+.quick p{margin:0;color:var(--fg)}
+.toc{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0;font-size:15.5px}
+.toc ol{margin:6px 0 0;padding-inline-start:20px;columns:2;column-gap:28px}.toc li{margin:3px 0;break-inside:avoid}
+@media (max-width:560px){.toc ol{columns:1}}
+figure{margin:20px 0 28px}figure img,figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.tw{overflow-x:auto;margin:16px 0 8px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);color:var(--fg);font-weight:650}tr:last-child td{border-bottom:0}
+td:first-child{color:var(--fg);font-weight:600}
+.y{color:var(--good);font-weight:650}.n{color:var(--bad);font-weight:650}.m{color:var(--mid);font-weight:650}
+tr.hi td{background:color-mix(in srgb,var(--amber) 9%,transparent)}
+.note{font-size:14px;color:var(--muted)}
+ol.steps{padding-inline-start:22px}ol.steps li{margin-bottom:14px}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);font-weight:650;text-decoration:none;padding:13px 22px;border-radius:12px;margin:6px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;color:var(--fg);font-weight:600}details p{margin:10px 0 0}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line);margin-inline-start:8px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font:15px/1.8 system-ui,"Segoe UI",Heebo,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--fg)}
+code,kbd{font:.9em ui-monospace,Menlo,Consolas,monospace;color:var(--fg)}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;background:var(--card)}
+td code{white-space:nowrap}
+.cards{list-style:none;padding:0;margin:20px 0}.cards li{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 18px;margin:0 0 12px}.cards a{font-weight:650;font-size:18px}.cards p{margin:4px 0 0;font-size:15.5px}
+a:focus-visible,summary:focus-visible,.tw:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:4px}
+.nb{white-space:nowrap}
+.skip{position:absolute;inset-inline-start:-9999px}.skip:focus{position:static;display:inline-block;margin:8px 0}
+</style>
+</head>
+<body><a class="skip" href="#top">דילוג לטקסט</a><main>
+<nav><a href="../../he/">Candlepage</a><a class="lang" href="../../permissions/" hreflang="en" lang="en">English</a></nav>
+<div class="crumb"><a href="../../he/">Candlepage</a> › <bdi>פרטיות והרשאות</bdi></div>
+
+<h1 id="top">פרטיות והרשאות, אחת אחת</h1>
+<p class="lead">Chrome כותב ש-Candlepage יכול "לקרוא ולשנות את כל הנתונים שלך בכל האתרים". מגיע לכם הסבר, אז הנה כל הרשאה, מה הקוד עושה איתה, ואיך לתת פחות.</p>
+<p class="meta">מאת בן מיטב, המפתח של Candlepage · עודכן ב-<time datetime="2027-01-01">1 בינואר 2027</time></p>
+
+<div class="quick"><p><strong>בקצרה:</strong> קובצי ה-PDF נפתחים על המחשב שלכם ולא מועלים לשום מקום. הגישה לכל האתרים נחוצה כי קובץ PDF יכול להיות בכל אתר. יש דיווחי תקלות וספירת שימוש, שניהם כבויים כברירת מחדל ונשלחים רק אם הפעלתם אותם. אין ב-Candlepage פרסומות או כלי מעקב חיצוניים. הוא לא עבר ביקורת אבטחה חיצונית.</p></div>
+
+<div class="toc" role="navigation" aria-label="בעמוד הזה"><strong>בעמוד הזה</strong><ol>
+<li><a href="#list">למה משמשת כל הרשאה</a></li>
+<li><a href="#sent">מה יכול לצאת מהמחשב, ומתי</a></li>
+<li><a href="#less">איך לתת פחות גישה</a></li>
+<li><a href="#check">בדקו בעצמכם</a></li>
+<li><a href="#faq">שאלות</a></li>
+</ol></div>
+<h2 id="list">למה משמשת כל הרשאה</h2>
+<div class="tw" tabindex="0" role="region" aria-label="פרטיות והרשאות"><table><thead><tr><th scope="col">הרשאה</th><th scope="col">למה Candlepage צריך אותה</th></tr></thead><tbody>
+<tr><td>כל האתרים (<code dir="ltr">&lt;all_urls&gt;</code>)</td><td>כדי להביא ולפתוח קובץ PDF מכל אתר שבו הוא נמצא, לזהות קבצים בתוך דף, ולספור קישורים ל-PDF בשביל המספר על הכפתור.</td></tr>
+<tr><td><code>webNavigation</code></td><td>כדי לזהות שלשונית עומדת לפתוח PDF ולפתוח במקומה את הקורא.</td></tr>
+<tr><td><code>tabs</code></td><td>כדי להעביר את הלשונית לקורא ולהציג את מספר הקבצים בלשונית שבה אתם נמצאים.</td></tr>
+<tr><td><code>scripting</code></td><td>כדי לחפש קובצי PDF בדף הנוכחי כשפותחים את חלון התוסף.</td></tr>
+<tr><td><code>storage</code></td><td>כדי לזכור את ההגדרות. הן יכולות לעבור עם חשבון ה-Chrome שלכם, אם הסנכרון פועל.</td></tr>
+<tr><td><code>unlimitedStorage</code></td><td>כדי לשמור בדפדפן את מה שבחרתם לשמור, כמו ספרים בספרייה, בלי מגבלת הגודל הרגילה.</td></tr>
+<tr><td><code>alarms</code></td><td>לבדיקות קצרות בזמן קבוע, למשל ניסיון נוסף לשלוח דיווח שהסכמתם לו.</td></tr>
+<tr><td>גישה לקבצים (כבויה עד שתאשרו)</td><td>כדי לפתוח קובצי PDF מהמחשב.</td></tr>
+</tbody></table></div>
+
+<h2 id="sent">מה יכול לצאת מהמחשב, ומתי</h2>
+<ul>
+<li><strong>קובצי ה-PDF: לא.</strong> הקורא מבקש את הקובץ מהאתר, כמו שהדפדפן היה עושה, ומצייר אותו על המחשב שלכם.</li>
+<li><strong>דיווחי תקלות: רק אם הסכמתם.</strong> כבויים כברירת מחדל. הם מתארים מה נכשל, וכוללים את שם האתר ואת המבנה הכללי של הכתובת, כשהשמות והמספרים מוחלפים.</li>
+<li><strong>ספירת שימוש: רק אם הסכמתם.</strong> כבויה כברירת מחדל. מספרים בלבד, למשל כמה קבצים נפתחו, ואף פעם לא אילו.</li>
+<li><strong>דיווח על צבעים: רק כשלוחצים על שליחה.</strong> אם יש בו תמונה, רואים אותה לפני כן.</li>
+<li><strong>הדף שנפתח אחרי הסרה:</strong> שום דבר לא נשלח אלא אם בחרתם סיבה ולחצתם על שליחה.</li>
+</ul>
+<p>הנוסח המלא, כולל כמה זמן דברים נשמרים, נמצא ב<a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">מדיניות הפרטיות</a> (באנגלית). אם יש הבדל בין הדף הזה למדיניות, המדיניות קובעת.</p>
+
+<h2 id="less">איך לתת פחות גישה</h2>
+<ol class="steps">
+<li>קליק ימני על הכפתור של Candlepage, ופותחים את האפשרות על גישה לנתוני אתרים (הניסוח משתנה בין גרסאות).</li>
+<li>בוחרים שיפעל רק בלחיצה, או רק באתרים שתבחרו.</li>
+<li>פותחים קובץ או שניים כדי לראות מה השתנה. באתר שלא אישרתם, ייתכן ש-Candlepage לא יצליח לטעון את הקובץ, והצופה של הדפדפן כן.</li>
+</ol>
+<p>זו הגדרה של הדפדפן שקיימת לכל תוסף, וזה הרגל טוב.</p>
+
+<h2 id="check">בדקו בעצמכם</h2>
+<p>קובצי התוסף נמצאים על המחשב שלכם, וכל אחד יכול לקרוא אותם. פתחו את כלי המפתחים בדף של הקורא, בחרו בלשונית Network ופתחו קובץ: תראו את הבקשה לקובץ עצמו ולא תראו העלאה. גם ב<a href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">עמוד החנות</a> מופיעות הצהרות הפרטיות שנמסרו ל-Google.</p>
+<p>מצאתם בעיה? כתבו ל-<a href="mailto:ben.meitav.work@gmail.com?subject=Candlepage%20security" dir="ltr">ben.meitav.work@gmail.com</a>. אני קורא כל הודעה.</p>
+
+<h2 id="faq">שאלות</h2>
+<details><summary>למה קורא PDF צריך גישה לכל האתרים?</summary><p>כי קובצי PDF נמצאים בכל האתרים. בלי זה התוסף לא היה יכול לפתוח קובץ מאתר שלא אישרתם מראש. אפשר להגביל אותו בדפדפן לאתרים שתבחרו.</p></details>
+<details><summary>Candlepage עוקב אחריי?</summary><p>לא. אין בו פרסומות או כלי מעקב חיצוניים. יש ספירת שימוש אנונימית, והיא כבויה עד שתפעילו אותה.</p></details>
+<details><summary>קוד המקור פתוח?</summary><p>לא. הקורא בנוי על PDF.js שהוא קוד פתוח, אבל הקוד של Candlepage עצמו לא פורסם כקוד פתוח.</p></details>
+<p><a class="btn" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">הוספה ל-Chrome, בחינם</a> <a class="btn ghost" href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">הוספה ל-Microsoft Edge</a></p>
+
+<footer><a href="../../he/">דף הבית</a> · <a href="../../he/docs/">תיעוד</a> · <a href="../../he/hebrew-pdf/">PDF בעברית</a> · <a href="../../he/rtl-pdf/">PDF מימין לשמאל</a> · <a href="../../he/compare/">השוואה</a> · <a href="../../he/articles/">מדריכים</a> · <a href="../../he/pdf-dark-mode/">מצב כהה ל-PDF</a> · <a href="../../he/faq/">שאלות נפוצות</a> · <a href="../../he/watch/">סרטון</a> · <a href="../../he/whats-new/">מה חדש</a> · <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">מדיניות פרטיות</a> · <a href="../../permissions/" hreflang="en" lang="en">English</a></footer>
+</main></body></html>

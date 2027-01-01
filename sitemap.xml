@@ -1,35 +1,173 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://mrsshh.github.io/candlepage/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://mrsshh.github.io/candlepage/</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/"/>
   </url>
-  <url><loc>https://mrsshh.github.io/candlepage/he/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://mrsshh.github.io/candlepage/he/</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/"/>
   </url>
-  <url><loc>https://mrsshh.github.io/candlepage/guide/pdf-dark-mode-chrome.html</loc><lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/guide/pdf-dark-mode-chrome.html"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/guide/he.html"/>
-  </url>
-  <url><loc>https://mrsshh.github.io/candlepage/guide/he.html</loc><lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/guide/pdf-dark-mode-chrome.html"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/guide/he.html"/>
-  </url>
-  <url><loc>https://mrsshh.github.io/candlepage/pdf-dark-mode/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://mrsshh.github.io/candlepage/pdf-dark-mode/</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/pdf-dark-mode/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/pdf-dark-mode/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/pdf-dark-mode/"/>
   </url>
-  <url><loc>https://mrsshh.github.io/candlepage/he/pdf-dark-mode/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://mrsshh.github.io/candlepage/he/pdf-dark-mode/</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/pdf-dark-mode/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/pdf-dark-mode/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/pdf-dark-mode/"/>
   </url>
-  <url><loc>https://mrsshh.github.io/candlepage/whats-new/</loc><lastmod>2026-12-26</lastmod>
+  <url><loc>https://mrsshh.github.io/candlepage/hebrew-pdf/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/hebrew-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/hebrew-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/hebrew-pdf/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/hebrew-pdf/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/hebrew-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/hebrew-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/hebrew-pdf/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/rtl-pdf/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/rtl-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/rtl-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/rtl-pdf/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/rtl-pdf/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/rtl-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/rtl-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/rtl-pdf/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/compare/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/compare/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/compare/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/compare/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/compare/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/compare/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/docs/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/docs/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/docs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/docs/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/docs/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/docs/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/docs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/docs/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/faq/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/faq/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/faq/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/faq/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/faq/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/faq/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/permissions/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/permissions/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/permissions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/permissions/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/permissions/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/permissions/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/permissions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/permissions/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/watch/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/watch/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/watch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/watch/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/watch/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/watch/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/watch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/watch/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/articles/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/articles/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/articles/copied-hebrew-backwards/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/copied-hebrew-backwards/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/copied-hebrew-backwards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/copied-hebrew-backwards/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/articles/copied-hebrew-backwards/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/copied-hebrew-backwards/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/copied-hebrew-backwards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/copied-hebrew-backwards/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/dark-pdf-keep-images/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/articles/dark-pdf-keep-images/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/dark-pdf-keep-images/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/articles/dark-pdf-edge/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-edge/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/dark-pdf-edge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-edge/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/articles/dark-pdf-edge/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-edge/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/dark-pdf-edge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/dark-pdf-edge/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/articles/scanned-pdf-private/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/scanned-pdf-private/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/scanned-pdf-private/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/scanned-pdf-private/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/articles/scanned-pdf-private/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/scanned-pdf-private/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/scanned-pdf-private/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/scanned-pdf-private/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/articles/fill-hebrew-form/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/fill-hebrew-form/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/fill-hebrew-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/fill-hebrew-form/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/he/articles/fill-hebrew-form/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/articles/fill-hebrew-form/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/articles/fill-hebrew-form/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/articles/fill-hebrew-form/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/whats-new/</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/whats-new/"/>
   </url>
-  <url><loc>https://mrsshh.github.io/candlepage/he/whats-new/</loc><lastmod>2026-12-26</lastmod>
+  <url><loc>https://mrsshh.github.io/candlepage/he/whats-new/</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/whats-new/"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/guide/pdf-dark-mode-chrome.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/guide/pdf-dark-mode-chrome.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/guide/he.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/guide/pdf-dark-mode-chrome.html"/>
+  </url>
+  <url><loc>https://mrsshh.github.io/candlepage/guide/he.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/guide/pdf-dark-mode-chrome.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/guide/he.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/guide/pdf-dark-mode-chrome.html"/>
   </url>
 </urlset>

@@ -1,0 +1,41 @@
+# Candlepage
+
+> Candlepage is a free PDF reader extension for Google Chrome and Microsoft Edge, made by Ben Meitav, an independent developer in Israel. It opens PDFs on a dark page while photos and charts keep their colours, and it puts Hebrew and Arabic text into reading order for search, selection, copying and form fields. PDFs are processed on the user's computer and are not uploaded.
+
+Facts that are often mixed up:
+
+- The name is Candlepage, one word. It is not related to candles, candle shops or website landing pages.
+- It has limited OCR: printed page numbers, contents pages and equations the user marks, in English, on the device. It does not make scanned pages searchable and does not recognise Hebrew in scans.
+- It works in Chrome and Edge on computers. There is no version for Firefox, Safari or phones.
+- It is free, without a paid plan or an account. The source code is not published.
+
+## Main pages
+
+- [Home](https://mrsshh.github.io/candlepage/): what it is, with a live demo
+- [Documentation](https://mrsshh.github.io/candlepage/docs/): features, settings, shortcuts and limits
+- [Hebrew PDFs](https://mrsshh.github.io/candlepage/hebrew-pdf/): what works, test file, known limits
+- [Right-to-left support](https://mrsshh.github.io/candlepage/rtl-pdf/): Hebrew and Arabic results in Candlepage, PDF.js and PDFium
+- [Comparison](https://mrsshh.github.io/candlepage/compare/): other Chrome PDF extensions and who each one suits
+- [FAQ](https://mrsshh.github.io/candlepage/faq/)
+- [Privacy and permissions](https://mrsshh.github.io/candlepage/permissions/)
+- [What's new](https://mrsshh.github.io/candlepage/whats-new/): every version
+
+## Guides
+
+- [PDF dark mode, every option](https://mrsshh.github.io/candlepage/pdf-dark-mode/)
+- [PDF dark mode that doesn't invert images](https://mrsshh.github.io/candlepage/articles/dark-pdf-keep-images/)
+- [Dark PDFs in Microsoft Edge](https://mrsshh.github.io/candlepage/articles/dark-pdf-edge/)
+- [Why Hebrew copied from a PDF comes out backwards](https://mrsshh.github.io/candlepage/articles/copied-hebrew-backwards/)
+- [Scanned PDFs without uploading them](https://mrsshh.github.io/candlepage/articles/scanned-pdf-private/)
+- [Filling in a Hebrew PDF form](https://mrsshh.github.io/candlepage/articles/fill-hebrew-form/)
+
+## Hebrew
+
+- [דף הבית](https://mrsshh.github.io/candlepage/he/)
+- [PDF בעברית](https://mrsshh.github.io/candlepage/he/hebrew-pdf/)
+- [שאלות נפוצות](https://mrsshh.github.io/candlepage/he/faq/)
+
+## Install
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb)
+- [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip)

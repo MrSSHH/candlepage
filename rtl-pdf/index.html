@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTL PDF Support: Why Hebrew and Arabic PDFs Break, and a Test You Can Run – Candlepage</title>
+<meta name="description" content="Why right-to-left PDFs come out scrambled when you search or copy, what a reader must do to fix it, and measured results for Hebrew and Arabic in Candlepage, PDF.js and PDFium.">
+<link rel="canonical" href="https://mrsshh.github.io/candlepage/rtl-pdf/">
+<link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/rtl-pdf/">
+<link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/rtl-pdf/">
+<link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/rtl-pdf/">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Candlepage"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Right-to-left PDFs: why they break and what support really means">
+<meta property="og:description" content="Why right-to-left PDFs come out scrambled when you search or copy, what a reader must do to fix it, and measured results for Hebrew and Arabic in Candlepage, PDF.js and PDFium.">
+<meta property="og:url" content="https://mrsshh.github.io/candlepage/rtl-pdf/">
+<meta property="og:image" content="https://mrsshh.github.io/candlepage/img/pages/arabic-pdf-dark.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mrsshh.github.io/candlepage/rtl-pdf/#article","headline":"Right-to-left PDFs: why they break and what support really means","description":"Why right-to-left PDFs come out scrambled when you search or copy, what a reader must do to fix it, and measured results for Hebrew and Arabic in Candlepage, PDF.js and PDFium.","inLanguage":"en","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","@id":"https://mrsshh.github.io/candlepage/#ben","name":"Ben Meitav"},"publisher":{"@id":"https://mrsshh.github.io/candlepage/#org"},"image":"https://mrsshh.github.io/candlepage/img/pages/arabic-pdf-dark.webp","mainEntityOfPage":"https://mrsshh.github.io/candlepage/rtl-pdf/","about":{"@id":"https://mrsshh.github.io/candlepage/#app"}},{"@type":"FAQPage","@id":"https://mrsshh.github.io/candlepage/rtl-pdf/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What does RTL support mean in a PDF reader?","acceptedAnswer":{"@type":"Answer","text":"Text that runs from right to left is searched, selected and copied in reading order, with numbers, brackets and English words in their places, and form fields start on the right. A mirrored menu alone is not enough."}},{"@type":"Question","name":"Does Candlepage support Arabic PDFs?","acceptedAnswer":{"@type":"Answer","text":"Yes for reading, search, selection, copying and form fields. The interface is in English or Hebrew only, and Arabic text you type may not show in a saved copy in every other viewer."}},{"@type":"Question","name":"Is this a fault in the PDF?","acceptedAnswer":{"@type":"Answer","text":"Usually not. The PDF format describes how a page looks, and the order of the text is often left for the reader to work out."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Candlepage","item":"https://mrsshh.github.io/candlepage/"},{"@type":"ListItem","position":2,"name":"Right-to-left PDFs","item":"https://mrsshh.github.io/candlepage/rtl-pdf/"}]},{"@type":"Organization","@id":"https://mrsshh.github.io/candlepage/#org","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","logo":{"@type":"ImageObject","url":"https://mrsshh.github.io/candlepage/img/icon-512.png","width":512,"height":512}},{"@type":"SoftwareApplication","@id":"https://mrsshh.github.io/candlepage/#app","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Microsoft Edge","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+<style>
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#9c5c00;--ink:#fff;--good:#2f7d4f;--bad:#b3422e;--mid:#8a6a12}
+@media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--good:#6cc58f;--bad:#f08a76;--mid:#e3c068}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}
+main{max-width:760px;margin:0 auto;padding:28px 0 64px}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:12px}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav .lang{color:var(--amber);font-weight:500}
+.crumb{font-size:14px;color:var(--muted);margin:22px 0 0}.crumb a{color:var(--muted)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:10px 0 14px;letter-spacing:-.02em}
+h2{font-size:clamp(23px,4.4vw,30px);line-height:1.2;margin:52px 0 12px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:19px;margin:26px 0 6px}
+p,li{color:var(--muted)}p{margin:0 0 14px}strong{color:var(--fg)}
+a{color:var(--amber)}
+.lead{font-size:19px;color:var(--fg);opacity:.85}
+.meta{font-size:14px;color:var(--muted);margin-bottom:22px}
+.quick{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--amber);border-radius:12px;padding:16px 18px;margin:22px 0}
+.quick p{margin:0;color:var(--fg)}
+.toc{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0;font-size:15.5px}
+.toc ol{margin:6px 0 0;padding-inline-start:20px;columns:2;column-gap:28px}.toc li{margin:3px 0;break-inside:avoid}
+@media (max-width:560px){.toc ol{columns:1}}
+figure{margin:20px 0 28px}figure img,figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.tw{overflow-x:auto;margin:16px 0 8px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);color:var(--fg);font-weight:650}tr:last-child td{border-bottom:0}
+td:first-child{color:var(--fg);font-weight:600}
+.y{color:var(--good);font-weight:650}.n{color:var(--bad);font-weight:650}.m{color:var(--mid);font-weight:650}
+tr.hi td{background:color-mix(in srgb,var(--amber) 9%,transparent)}
+.note{font-size:14px;color:var(--muted)}
+ol.steps{padding-inline-start:22px}ol.steps li{margin-bottom:14px}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);font-weight:650;text-decoration:none;padding:13px 22px;border-radius:12px;margin:6px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;color:var(--fg);font-weight:600}details p{margin:10px 0 0}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line);margin-inline-start:8px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font:15px/1.8 system-ui,"Segoe UI",Heebo,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--fg)}
+code,kbd{font:.9em ui-monospace,Menlo,Consolas,monospace;color:var(--fg)}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;background:var(--card)}
+td code{white-space:nowrap}
+.cards{list-style:none;padding:0;margin:20px 0}.cards li{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 18px;margin:0 0 12px}.cards a{font-weight:650;font-size:18px}.cards p{margin:4px 0 0;font-size:15.5px}
+a:focus-visible,summary:focus-visible,.tw:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:4px}
+.nb{white-space:nowrap}
+.skip{position:absolute;inset-inline-start:-9999px}.skip:focus{position:static;display:inline-block;margin:8px 0}
+</style>
+</head>
+<body><a class="skip" href="#top">Skip to the text</a><main>
+<nav><a href="../">Candlepage</a><a class="lang" href="../he/rtl-pdf/" hreflang="he" lang="he">עברית</a></nav>
+<div class="crumb"><a href="../">Candlepage</a> › <bdi>Right-to-left PDFs</bdi></div>
+
+<h1 id="top">Right-to-left PDFs: why they break and what support really means</h1>
+<p class="lead">"Supports RTL" can mean anything from a mirrored menu to text you can actually search. This page explains what goes wrong inside a right-to-left PDF, gives you two test files, and shows what three readers made of them.</p>
+<p class="meta">By Ben Meitav, developer of Candlepage · Updated <time datetime="2027-01-01">1 January 2027</time></p>
+
+<div class="quick"><p><strong>Short answer:</strong> a PDF stores where each letter sits on the page, not the order you read it in. For Hebrew and Arabic the reader has to work the order out again, and mixed lines with numbers, brackets or English are where it fails. Candlepage rebuilds the order for search, selection, copying and form fields. In the test below it kept every line in order in Hebrew and Arabic, except for a full stop after an English word.</p></div>
+
+<div class="toc" role="navigation" aria-label="On this page"><strong>On this page</strong><ol>
+<li><a href="#why">What goes wrong inside the file</a></li>
+<li><a href="#results">Results: the same two pages in three readers</a></li>
+<li><a href="#languages">What is supported, by task</a></li>
+<li><a href="#checklist">Check any reader in two minutes</a></li>
+<li><a href="#faq">Questions</a></li>
+</ol></div>
+<figure><img src="../img/pages/arabic-pdf-dark.webp" width="1280" height="900" alt="An Arabic PDF open in Candlepage with a dark page, mixing Arabic with English words, years in brackets and a small table">
+<figcaption>The Arabic test file in Candlepage 3.22.97.</figcaption></figure>
+<h2 id="why">What goes wrong inside the file</h2>
+<p>Text on the web is stored in <em>logical order</em>, the order you type and read, and the browser arranges it on screen. The W3C <a href="https://www.w3.org/International/questions/qa-visual-vs-logical">explains the difference from visual order</a> and why it matters for search. A PDF makes no such promise. It is a list of shapes with positions, and a line of Hebrew may be stored from left to right, right to left, or in pieces.</p>
+<p>Nothing looks wrong on the page, because every letter is in its place. The trouble starts when software has to turn the shapes back into text:</p>
+<ul>
+<li><strong>Order.</strong> Whole lines or groups of words come out from the wrong end.</li>
+<li><strong>Numbers and English.</strong> These run from left to right inside a right-to-left line, so the pieces around them swap places.</li>
+<li><strong>Brackets.</strong> An opening bracket in Hebrew has the shape of a closing one in English. Get it wrong and "(2019)" becomes ")2019(".</li>
+<li><strong>Arabic letter forms.</strong> A PDF may store the joined shape of a letter instead of the letter. It looks the same, but a search for the word you type finds nothing.</li>
+<li><strong>Vowel points.</strong> They are separate marks that can end up beside the wrong letter.</li>
+</ul>
+
+<h2 id="results">Results: the same two pages in three readers</h2>
+<p>Each file is one page made in Chromium: <a href="../rtl-pdf/test/hebrew-test.pdf">Hebrew test PDF</a>, <a href="../rtl-pdf/test/arabic-test.pdf">Arabic test PDF</a>. PDF.js is the engine behind Firefox's viewer and many extensions, including Candlepage, which adds its own right-to-left handling. PDFium is the engine behind Chrome's viewer.</p>
+<div class="tw" tabindex="0" role="region" aria-label="Right-to-left PDFs"><table><thead><tr><th scope="col">Line</th><th scope="col">Candlepage 3.22.97</th><th scope="col">PDF.js 5.4.530, unchanged</th><th scope="col">PDFium 159</th></tr></thead><tbody>
+<tr><td>Hebrew with years in brackets</td><td class="y">In order</td><td class="n">Order lost</td><td class="m">Brackets turned</td></tr>
+<tr><td>Hebrew with "Adobe Reader" and a number</td><td class="y">In order</td><td class="n">Order lost</td><td class="m">"Reader Adobe"</td></tr>
+<tr><td>Hebrew table row</td><td class="y">Cells apart</td><td class="n">Cells run together</td><td class="y">Cells apart</td></tr>
+<tr><td>Arabic heading</td><td class="y">In order</td><td class="n">Joined shapes, order lost</td><td class="n">Last word backwards</td></tr>
+<tr><td>Arabic with years in brackets</td><td class="y">In order</td><td class="n">Joined shapes, order lost</td><td class="n">Some words backwards</td></tr>
+<tr><td>Full stop after "Chrome" at the end of a line</td><td class="n">Moves before the word</td><td class="n">Moves</td><td class="n">Moves in Hebrew, correct in Arabic</td></tr>
+</tbody></table></div>
+<p>This is the Arabic sentence about the 24 studies as each reader returned it:</p>
+<p class="note">Candlepage 3.22.97</p>
+<pre dir="rtl" lang="ar">تستعرض المقالة 24 دراسة (2019 حتى 2026) عن القراءة من الشاشة</pre>
+<p class="note">PDFium 159</p>
+<pre dir="rtl" lang="ar">تستعرض ةلاقملا 24 ةسارد) 2019 ىتح 2026( نع القراءة نم ةشاشلا</pre>
+<p>Searching in Candlepage found all eight test phrases, four in each language, once each.</p>
+<h3>How it was measured</h3>
+<p>Candlepage ran in Chromium 158, and the text came from its own search and copy. For PDF.js and PDFium the text was taken from the engine directly, through <code>getTextContent()</code> and the text page API. Firefox and Chrome add their own steps on top, so what you see in those browsers can differ. Two pages from one program are not a survey of all PDFs, which is why the files are here for you to try.</p>
+
+<h2 id="languages">What is supported, by task</h2>
+<div class="tw" tabindex="0" role="region" aria-label="Right-to-left PDFs"><table><thead><tr><th scope="col">Task</th><th scope="col">Hebrew</th><th scope="col">Arabic</th></tr></thead><tbody>
+<tr><td>Search and copy</td><td class="y">Yes</td><td class="y">Yes, including joined letters</td></tr>
+<tr><td>Select in reading order</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+<tr><td>Form fields start on the right</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+<tr><td>Text you type shows in a saved copy elsewhere</td><td class="y">Yes</td><td class="m">Depends on the other viewer</td></tr>
+<tr><td>Interface language</td><td class="y">Yes</td><td class="n">No, English or Hebrew</td></tr>
+<tr><td>Text from scanned pages</td><td class="n">No</td><td class="n">No</td></tr>
+</tbody></table></div>
+<p>Persian and Urdu use the same direction and many of the same letters, but I have not tested them, so I make no claim.</p>
+
+<h2 id="checklist">Check any reader in two minutes</h2>
+<ol class="steps">
+<li>Open a test file and search for a phrase that has a number in brackets.</li>
+<li>Select one full line that mixes Hebrew or Arabic with English, copy it, and paste it into a plain text editor.</li>
+<li>Look at the order of the words, the direction of the brackets and the place of the full stop.</li>
+<li>If you fill in forms, save one with a Hebrew name in it and open the copy in a different viewer.</li>
+</ol>
+<p>Reading mostly Hebrew? The <a href="../hebrew-pdf/">Hebrew page</a> has the everyday version of this.</p>
+
+<h2 id="faq">Questions</h2>
+<details><summary>What does RTL support mean in a PDF reader?</summary><p>Text that runs from right to left is searched, selected and copied in reading order, with numbers, brackets and English words in their places, and form fields start on the right. A mirrored menu alone is not enough.</p></details>
+<details><summary>Does Candlepage support Arabic PDFs?</summary><p>Yes for reading, search, selection, copying and form fields. The interface is in English or Hebrew only, and Arabic text you type may not show in a saved copy in every other viewer.</p></details>
+<details><summary>Is this a fault in the PDF?</summary><p>Usually not. The PDF format describes how a page looks, and the order of the text is often left for the reader to work out.</p></details>
+<p><a class="btn" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">Add Candlepage to Chrome, free</a> <a class="btn ghost" href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">Add to Microsoft Edge</a></p>
+
+<footer><a href="../">Candlepage home</a> · <a href="../docs/">Documentation</a> · <a href="../hebrew-pdf/">Hebrew PDFs</a> · <a href="../compare/">Comparison</a> · <a href="../articles/">Guides</a> · <a href="../pdf-dark-mode/">PDF dark mode</a> · <a href="../faq/">FAQ</a> · <a href="../permissions/">Permissions</a> · <a href="../watch/">Video</a> · <a href="../whats-new/">What's new</a> · <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">Privacy policy</a> · <a href="../he/rtl-pdf/" hreflang="he" lang="he">עברית</a></footer>
+</main></body></html>

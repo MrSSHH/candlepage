@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>התיעוד של Candlepage: תכונות, הגדרות, קיצורי מקשים ומגבלות</title>
+<meta name="description" content="איך Candlepage עובד: פתיחת קובצי PDF, הגדרות הדף הכהה, מצבי תמונות, ספרים סרוקים, חיפוש, טפסים, כתיבה, הדפסה, כלי מתמטיקה, קיצורי מקשים, דפדפנים ומגבלות.">
+<link rel="canonical" href="https://mrsshh.github.io/candlepage/he/docs/">
+<link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/docs/">
+<link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/docs/">
+<link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/docs/">
+<link rel="icon" href="../../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Candlepage"><meta property="og:locale" content="he_IL">
+<meta property="og:title" content="התיעוד של Candlepage">
+<meta property="og:description" content="איך Candlepage עובד: פתיחת קובצי PDF, הגדרות הדף הכהה, מצבי תמונות, ספרים סרוקים, חיפוש, טפסים, כתיבה, הדפסה, כלי מתמטיקה, קיצורי מקשים, דפדפנים ומגבלות.">
+<meta property="og:url" content="https://mrsshh.github.io/candlepage/he/docs/">
+<meta property="og:image" content="https://mrsshh.github.io/candlepage/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mrsshh.github.io/candlepage/he/docs/#article","headline":"התיעוד של Candlepage","description":"איך Candlepage עובד: פתיחת קובצי PDF, הגדרות הדף הכהה, מצבי תמונות, ספרים סרוקים, חיפוש, טפסים, כתיבה, הדפסה, כלי מתמטיקה, קיצורי מקשים, דפדפנים ומגבלות.","inLanguage":"he","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","@id":"https://mrsshh.github.io/candlepage/#ben","name":"Ben Meitav"},"publisher":{"@id":"https://mrsshh.github.io/candlepage/#org"},"image":"https://mrsshh.github.io/candlepage/img/og.jpg","mainEntityOfPage":"https://mrsshh.github.io/candlepage/he/docs/","about":{"@id":"https://mrsshh.github.io/candlepage/#app"}},{"@type":"FAQPage","@id":"https://mrsshh.github.io/candlepage/he/docs/#faq","inLanguage":"he","mainEntity":[{"@type":"Question","name":"Candlepage משנה את קובץ ה-PDF שלי?","acceptedAnswer":{"@type":"Answer","text":"לא. הדף הכהה מופיע רק על המסך. קובץ משתנה רק אם שומרים עותק עם משהו שמילאתם או הוספתם."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Candlepage","item":"https://mrsshh.github.io/candlepage/he/"},{"@type":"ListItem","position":2,"name":"תיעוד","item":"https://mrsshh.github.io/candlepage/he/docs/"}]},{"@type":"Organization","@id":"https://mrsshh.github.io/candlepage/#org","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","logo":{"@type":"ImageObject","url":"https://mrsshh.github.io/candlepage/img/icon-512.png","width":512,"height":512}},{"@type":"SoftwareApplication","@id":"https://mrsshh.github.io/candlepage/#app","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/he/","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Microsoft Edge","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+<style>
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#9c5c00;--ink:#fff;--good:#2f7d4f;--bad:#b3422e;--mid:#8a6a12}
+@media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--good:#6cc58f;--bad:#f08a76;--mid:#e3c068}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}
+main{max-width:760px;margin:0 auto;padding:28px 0 64px}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:12px}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav .lang{color:var(--amber);font-weight:500}
+.crumb{font-size:14px;color:var(--muted);margin:22px 0 0}.crumb a{color:var(--muted)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:10px 0 14px;letter-spacing:-.02em}
+h2{font-size:clamp(23px,4.4vw,30px);line-height:1.2;margin:52px 0 12px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:19px;margin:26px 0 6px}
+p,li{color:var(--muted)}p{margin:0 0 14px}strong{color:var(--fg)}
+a{color:var(--amber)}
+.lead{font-size:19px;color:var(--fg);opacity:.85}
+.meta{font-size:14px;color:var(--muted);margin-bottom:22px}
+.quick{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--amber);border-radius:12px;padding:16px 18px;margin:22px 0}
+.quick p{margin:0;color:var(--fg)}
+.toc{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0;font-size:15.5px}
+.toc ol{margin:6px 0 0;padding-inline-start:20px;columns:2;column-gap:28px}.toc li{margin:3px 0;break-inside:avoid}
+@media (max-width:560px){.toc ol{columns:1}}
+figure{margin:20px 0 28px}figure img,figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.tw{overflow-x:auto;margin:16px 0 8px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);color:var(--fg);font-weight:650}tr:last-child td{border-bottom:0}
+td:first-child{color:var(--fg);font-weight:600}
+.y{color:var(--good);font-weight:650}.n{color:var(--bad);font-weight:650}.m{color:var(--mid);font-weight:650}
+tr.hi td{background:color-mix(in srgb,var(--amber) 9%,transparent)}
+.note{font-size:14px;color:var(--muted)}
+ol.steps{padding-inline-start:22px}ol.steps li{margin-bottom:14px}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);font-weight:650;text-decoration:none;padding:13px 22px;border-radius:12px;margin:6px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;color:var(--fg);font-weight:600}details p{margin:10px 0 0}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line);margin-inline-start:8px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font:15px/1.8 system-ui,"Segoe UI",Heebo,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--fg)}
+code,kbd{font:.9em ui-monospace,Menlo,Consolas,monospace;color:var(--fg)}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;background:var(--card)}
+td code{white-space:nowrap}
+.cards{list-style:none;padding:0;margin:20px 0}.cards li{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 18px;margin:0 0 12px}.cards a{font-weight:650;font-size:18px}.cards p{margin:4px 0 0;font-size:15.5px}
+a:focus-visible,summary:focus-visible,.tw:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:4px}
+.nb{white-space:nowrap}
+.skip{position:absolute;inset-inline-start:-9999px}.skip:focus{position:static;display:inline-block;margin:8px 0}
+</style>
+</head>
+<body><a class="skip" href="#top">דילוג לטקסט</a><main>
+<nav><a href="../../he/">Candlepage</a><a class="lang" href="../../docs/" hreflang="en" lang="en">English</a></nav>
+<div class="crumb"><a href="../../he/">Candlepage</a> › <bdi>תיעוד</bdi></div>
+
+<h1 id="top">התיעוד של Candlepage</h1>
+<p class="lead">כל מה ש-Candlepage עושה, בערך לפי הסדר שבו תצטרכו אותו, וגם מה הוא לא עושה. נכון לגרסה 3.22.97.</p>
+<p class="meta">מאת בן מיטב, המפתח של Candlepage · עודכן ב-<time datetime="2027-01-01">1 בינואר 2027</time></p>
+
+<div class="quick"><p><strong>בפסקה אחת:</strong> Candlepage מחליף את צופה ה-PDF של הדפדפן ב-Chrome וב-Edge. כל קישור ל-PDF נפתח בקורא שלו, הדף כהה והתמונות שומרות על הצבעים. כל העבודה על הקובץ נעשית במחשב שלכם. מתג אחד בחלון התוסף מחזיר את הצופה של הדפדפן.</p></div>
+
+<div class="toc" role="navigation" aria-label="בעמוד הזה"><strong>בעמוד הזה</strong><ol>
+<li><a href="#open">פתיחת קובצי PDF</a></li>
+<li><a href="#local">קבצים מהמחשב</a></li>
+<li><a href="#look">הגדרות הדף הכהה</a></li>
+<li><a href="#pictures">מצבי תמונות</a></li>
+<li><a href="#scans">ספרים סרוקים</a></li>
+<li><a href="#search">חיפוש, סימון, העתקה</a></li>
+<li><a href="#forms">טפסים וכתיבה</a></li>
+<li><a href="#save">שמירה והדפסה</a></li>
+<li><a href="#math">כלי מתמטיקה</a></li>
+<li><a href="#keys">קיצורי מקשים</a></li>
+<li><a href="#limits">מה הוא לא עושה</a></li>
+<li><a href="#how">איך זה עובד</a></li>
+<li><a href="#faq">שאלות</a></li>
+</ol></div>
+<h2 id="open">פתיחת קובצי PDF</h2>
+<p>לוחצים על קישור ל-PDF והוא נפתח ב-Candlepage. יש עוד שלוש דרכים:</p>
+<ul>
+<li><strong>PDF Radar.</strong> המספר על כפתור התוסף הוא מספר קובצי ה-PDF בדף. לחיצה פותחת רשימה, ומשם פותחים קובץ או קופצים לקישור שלו.</li>
+<li><strong>Google Drive.</strong> כפתור ב-drive.google.com פותח את הקובץ ב-Candlepage.</li>
+<li><strong>אתרי קורסים.</strong> קבצים באתרים כמו Moodle נפתחים כל עוד אתם מחוברים. אם התנתקתם, מופיעה הודעה שאומרת זאת.</li>
+</ul>
+<h2 id="local">קבצים מהמחשב</h2>
+<p>Chrome ו-Edge חוסמים תוספים מקבצים מקומיים עד שמאשרים פעם אחת.</p>
+<ol class="steps"><li>פותחים <code>chrome://extensions</code>, וב-Edge את <code>edge://extensions</code>.</li><li>לוחצים על <strong>פרטים</strong> מתחת ל-Candlepage.</li><li>מפעילים את <strong>Allow access to file URLs</strong>.</li></ol>
+<p>Candlepage מציג את השלבים האלה בפעם הראשונה שפותחים קובץ מהמחשב, ופותח את הקובץ שוב כשהמתג פועל.</p>
+<h2 id="look">הגדרות הדף הכהה</h2>
+<p>בכפתור השמש נמצאים בהירות, ניגודיות, גוון חם (ספיה) וצבע הרקע. כפתור הירח עובר בין דף כהה לבהיר, וכך גם <kbd dir="ltr">Alt+Shift+D</kbd>. החזיקו <kbd dir="ltr">Alt+O</kbd> כדי לראות את הדף כמו שהודפס.</p>
+<h2 id="pictures">מצבי תמונות</h2>
+<div class="tw" tabindex="0" role="region" aria-label="תיעוד"><table><thead><tr><th scope="col">מצב</th><th scope="col">תצלומים ותרשימים</th><th scope="col">צילומי מסך ושרטוטים בהירים</th><th scope="col">עמודים סרוקים</th></tr></thead><tbody>
+<tr class="hi"><td>אוטומטי (כאן מתחילים משתמשים חדשים)</td><td>שומרים על הצבעים</td><td>נעשים כהים</td><td>נעשים כהים</td></tr>
+<tr><td>הכול</td><td>שומרים על הצבעים</td><td>נשארים כמו בדפוס, חוץ משרטוטים עם רקע שקוף</td><td>נעשים כהים</td></tr>
+<tr><td>כבוי</td><td>מתהפכים</td><td>מתהפכים</td><td>מתהפכים</td></tr>
+</tbody></table></div>
+<p>אפשר לבחור מצב לקובץ אחד או לכולם. המצב האוטומטי מסתכל על כל תמונה ומחליט, והוא לא תמיד צודק. אם תמונה נראית לא נכון, העבירו את הקובץ למצב הכול.</p>
+<h2 id="scans">ספרים סרוקים</h2>
+<p>באישור שלכם, לכל ספר בנפרד, Candlepage קורא את מספרי העמודים המודפסים, כולל ספרות רומיות, ובונה מתוכן העניינים רשימת פרקים שאפשר ללחוץ עליה. הזיהוי רץ על המחשב שלכם עם מודל לאנגלית. הוא לא הופך את שאר העמוד לטקסט שאפשר לחפש בו.</p>
+<h2 id="search">חיפוש, סימון, העתקה</h2>
+<p><kbd dir="ltr">Ctrl+F</kbd> (ב-Mac <kbd dir="ltr">⌘+F</kbd>) מחפש בכל הקובץ. בחירת הכול והעתקה לוקחת את כל המסמך. שורות בעברית ובערבית מסודרות קודם לפי סדר הקריאה, ראו <a href="../../he/rtl-pdf/">PDF מימין לשמאל</a>. אם העמוד הוא רק תמונה, תיבת החיפוש אומרת זאת.</p>
+<h2 id="forms">טפסים וכתיבה</h2>
+<p>שדות למילוי עובדים, כולל הרבה טפסי XFA של Adobe. אפשר גם לצייר, להדגיש, להקליד על הדף ולהוסיף תמונות, ולחזור ולערוך טקסט שהוספתם בלחיצה כפולה. טקסט בעברית, ברוסית, באוקראינית, ביוונית, בפולנית, בצ'כית ובטורקית נשמר עם האותיות עצמן, ולכן גם תוכנות אחרות יכולות להציג אותו.</p>
+<h2 id="save">שמירה והדפסה</h2>
+<p>שומרים עותק כדי לשמור מה שמילאתם או ציירתם. הקובץ עצמו נשאר בהיר: הדף הכהה הוא רק הדרך שבה Candlepage מציג אותו, וההדפסה משתמשת במקור. בתפריט של הקליק הימני אפשר לשמור כל תמונה בנפרד, כהה או כמו בדפוס.</p>
+<h2 id="math">כלי מתמטיקה (ניסיוניים, כבויים כברירת מחדל)</h2>
+<p>מסמנים ביטוי, או מקיפים משוואה במסגרת, ואפשר לחשב, לראות שלבים, לשרטט גרף או לשמור את הנוסחה. הכלי עלול לקרוא משוואה לא נכון, אז בדקו תשובות שחשובות לכם.</p>
+<h2 id="keys">קיצורי מקשים</h2>
+<div class="tw" tabindex="0" role="region" aria-label="תיעוד"><table><thead><tr><th scope="col">מקשים</th><th scope="col">מה קורה</th></tr></thead><tbody>
+<tr><td><kbd dir="ltr">Alt+Shift+D</kbd></td><td>דף כהה או בהיר. משנים ב-<code dir="ltr">chrome://extensions/shortcuts</code></td></tr>
+<tr><td><kbd dir="ltr">Alt+O</kbd> בהחזקה</td><td>הדף כמו שהודפס</td></tr>
+<tr><td><kbd dir="ltr">Ctrl+F</kbd></td><td>חיפוש</td></tr>
+</tbody></table></div>
+<h2 id="limits">מה הוא לא עושה</h2>
+<ul>
+<li>לא הופך עמודים סרוקים לטקסט, בשום שפה.</li>
+<li>לא מאחד, מפצל או ממיר קבצים, לא משכתב פסקאות קיימות ולא יוצר חתימה דיגיטלית מאושרת.</li>
+<li>לא מסנכרן את הספרייה בין מחשבים ולא משתף הערות.</li>
+<li>לא עובד ב-Firefox, ב-Safari או בטלפון.</li>
+<li>לא פועל בדפים שבהם הדפדפן חוסם תוספים, למשל חנות Chrome עצמה.</li>
+</ul>
+<h2 id="how">איך זה עובד</h2>
+<p>Candlepage בנוי על <a href="https://mozilla.github.io/pdf.js/">PDF.js</a>, מנוע ה-PDF של Mozilla בקוד פתוח. בזמן שהעמוד מצויר, Candlepage מפריד בין הרקע, הטקסט, השרטוטים והתמונות. הרקע והטקסט מקבלים צבעים של דף כהה, וכל תמונה מטופלת לפי המצב שבחרתם. זה שונה מהיפוך של העמוד המוכן, שמשנה כל פיקסל. טקסט מימין לשמאל מסודר לפי סדר הקריאה בשלב נפרד, לפני החיפוש וההעתקה. זיהוי הטקסט משתמש ב-Tesseract, שמגיע עם התוסף.</p>
+
+<h2 id="faq">שאלות</h2>
+<details><summary>Candlepage משנה את קובץ ה-PDF שלי?</summary><p>לא. הדף הכהה מופיע רק על המסך. קובץ משתנה רק אם שומרים עותק עם משהו שמילאתם או הוספתם.</p></details>
+<p><a class="btn" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">הוספה ל-Chrome, בחינם</a> <a class="btn ghost" href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">הוספה ל-Microsoft Edge</a></p>
+
+<footer><a href="../../he/">דף הבית</a> · <a href="../../he/hebrew-pdf/">PDF בעברית</a> · <a href="../../he/rtl-pdf/">PDF מימין לשמאל</a> · <a href="../../he/compare/">השוואה</a> · <a href="../../he/articles/">מדריכים</a> · <a href="../../he/pdf-dark-mode/">מצב כהה ל-PDF</a> · <a href="../../he/faq/">שאלות נפוצות</a> · <a href="../../he/permissions/">הרשאות</a> · <a href="../../he/watch/">סרטון</a> · <a href="../../he/whats-new/">מה חדש</a> · <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">מדיניות פרטיות</a> · <a href="../../docs/" hreflang="en" lang="en">English</a></footer>
+</main></body></html>

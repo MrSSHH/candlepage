@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is Candlepage Safe? Every Permission and What Stays on Your Computer</title>
+<meta name="description" content="Why the Candlepage PDF extension asks for access to all sites, what each Chrome permission is used for, what can be sent and only when, and how to limit it.">
+<link rel="canonical" href="https://mrsshh.github.io/candlepage/permissions/">
+<link rel="alternate" hreflang="en" href="https://mrsshh.github.io/candlepage/permissions/">
+<link rel="alternate" hreflang="he" href="https://mrsshh.github.io/candlepage/he/permissions/">
+<link rel="alternate" hreflang="x-default" href="https://mrsshh.github.io/candlepage/permissions/">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Candlepage"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Privacy and permissions, one by one">
+<meta property="og:description" content="Why the Candlepage PDF extension asks for access to all sites, what each Chrome permission is used for, what can be sent and only when, and how to limit it.">
+<meta property="og:url" content="https://mrsshh.github.io/candlepage/permissions/">
+<meta property="og:image" content="https://mrsshh.github.io/candlepage/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mrsshh.github.io/candlepage/permissions/#article","headline":"Privacy and permissions, one by one","description":"Why the Candlepage PDF extension asks for access to all sites, what each Chrome permission is used for, what can be sent and only when, and how to limit it.","inLanguage":"en","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","@id":"https://mrsshh.github.io/candlepage/#ben","name":"Ben Meitav"},"publisher":{"@id":"https://mrsshh.github.io/candlepage/#org"},"image":"https://mrsshh.github.io/candlepage/img/og.jpg","mainEntityOfPage":"https://mrsshh.github.io/candlepage/permissions/","about":{"@id":"https://mrsshh.github.io/candlepage/#app"}},{"@type":"FAQPage","@id":"https://mrsshh.github.io/candlepage/permissions/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Why does a PDF reader need access to all websites?","acceptedAnswer":{"@type":"Answer","text":"Because PDFs are on all websites. Without it the extension couldn't open a PDF from a site you hadn't approved first. You can limit it to chosen sites in the browser."}},{"@type":"Question","name":"Does Candlepage track me?","acceptedAnswer":{"@type":"Answer","text":"No. It has no advertising or outside analytics. Anonymous usage counts exist but are off until you turn them on."}},{"@type":"Question","name":"Is the source code public?","acceptedAnswer":{"@type":"Answer","text":"No. The reader is built on the open-source PDF.js, and Candlepage's own code is not published as open source."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Candlepage","item":"https://mrsshh.github.io/candlepage/"},{"@type":"ListItem","position":2,"name":"Privacy and permissions","item":"https://mrsshh.github.io/candlepage/permissions/"}]},{"@type":"Organization","@id":"https://mrsshh.github.io/candlepage/#org","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","logo":{"@type":"ImageObject","url":"https://mrsshh.github.io/candlepage/img/icon-512.png","width":512,"height":512}},{"@type":"SoftwareApplication","@id":"https://mrsshh.github.io/candlepage/#app","name":"Candlepage","url":"https://mrsshh.github.io/candlepage/","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Microsoft Edge","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+<style>
+:root{--bg:#f4f3f0;--fg:#1d1a16;--muted:#625b52;--line:#dcd8d0;--card:#fbfaf7;--amber:#9c5c00;--ink:#fff;--good:#2f7d4f;--bad:#b3422e;--mid:#8a6a12}
+@media (prefers-color-scheme:dark){:root{--bg:#15120f;--fg:#f1ece3;--muted:#a79e90;--line:#352f27;--card:#1c1814;--amber:#f2a73b;--ink:#1a1206;--good:#6cc58f;--bad:#f08a76;--mid:#e3c068}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.68 system-ui,"Segoe UI",Heebo,sans-serif;padding:0 16px}
+main{max-width:760px;margin:0 auto;padding:28px 0 64px}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:12px}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav .lang{color:var(--amber);font-weight:500}
+.crumb{font-size:14px;color:var(--muted);margin:22px 0 0}.crumb a{color:var(--muted)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:10px 0 14px;letter-spacing:-.02em}
+h2{font-size:clamp(23px,4.4vw,30px);line-height:1.2;margin:52px 0 12px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:19px;margin:26px 0 6px}
+p,li{color:var(--muted)}p{margin:0 0 14px}strong{color:var(--fg)}
+a{color:var(--amber)}
+.lead{font-size:19px;color:var(--fg);opacity:.85}
+.meta{font-size:14px;color:var(--muted);margin-bottom:22px}
+.quick{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--amber);border-radius:12px;padding:16px 18px;margin:22px 0}
+.quick p{margin:0;color:var(--fg)}
+.toc{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0;font-size:15.5px}
+.toc ol{margin:6px 0 0;padding-inline-start:20px;columns:2;column-gap:28px}.toc li{margin:3px 0;break-inside:avoid}
+@media (max-width:560px){.toc ol{columns:1}}
+figure{margin:20px 0 28px}figure img,figure video{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.tw{overflow-x:auto;margin:16px 0 8px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);color:var(--fg);font-weight:650}tr:last-child td{border-bottom:0}
+td:first-child{color:var(--fg);font-weight:600}
+.y{color:var(--good);font-weight:650}.n{color:var(--bad);font-weight:650}.m{color:var(--mid);font-weight:650}
+tr.hi td{background:color-mix(in srgb,var(--amber) 9%,transparent)}
+.note{font-size:14px;color:var(--muted)}
+ol.steps{padding-inline-start:22px}ol.steps li{margin-bottom:14px}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);font-weight:650;text-decoration:none;padding:13px 22px;border-radius:12px;margin:6px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;color:var(--fg);font-weight:600}details p{margin:10px 0 0}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line);margin-inline-start:8px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font:15px/1.8 system-ui,"Segoe UI",Heebo,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--fg)}
+code,kbd{font:.9em ui-monospace,Menlo,Consolas,monospace;color:var(--fg)}kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;background:var(--card)}
+td code{white-space:nowrap}
+.cards{list-style:none;padding:0;margin:20px 0}.cards li{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 18px;margin:0 0 12px}.cards a{font-weight:650;font-size:18px}.cards p{margin:4px 0 0;font-size:15.5px}
+a:focus-visible,summary:focus-visible,.tw:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:4px}
+.nb{white-space:nowrap}
+.skip{position:absolute;inset-inline-start:-9999px}.skip:focus{position:static;display:inline-block;margin:8px 0}
+</style>
+</head>
+<body><a class="skip" href="#top">Skip to the text</a><main>
+<nav><a href="../">Candlepage</a><a class="lang" href="../he/permissions/" hreflang="he" lang="he">עברית</a></nav>
+<div class="crumb"><a href="../">Candlepage</a> › <bdi>Privacy and permissions</bdi></div>
+
+<h1 id="top">Privacy and permissions, one by one</h1>
+<p class="lead">Chrome says Candlepage can "read and change all your data on all websites". That sentence deserves an explanation, so here is every permission, what the code uses it for, and how to give it less.</p>
+<p class="meta">By Ben Meitav, developer of Candlepage · Updated <time datetime="2027-01-01">1 January 2027</time></p>
+
+<div class="quick"><p><strong>Short answer:</strong> your PDFs are opened on your own computer and are not uploaded. The access to all sites is needed because a PDF can be on any site. Problem reports and usage counts exist, are off by default, and are sent only if you turn them on. Candlepage has no advertising and no outside analytics. It has not had an outside security audit.</p></div>
+
+<div class="toc" role="navigation" aria-label="On this page"><strong>On this page</strong><ol>
+<li><a href="#list">What each permission is for</a></li>
+<li><a href="#sent">What can leave your computer, and when</a></li>
+<li><a href="#less">How to give it less access</a></li>
+<li><a href="#check">Check it yourself</a></li>
+<li><a href="#faq">Questions</a></li>
+</ol></div>
+<h2 id="list">What each permission is for</h2>
+<div class="tw" tabindex="0" role="region" aria-label="Privacy and permissions"><table><thead><tr><th scope="col">Permission</th><th scope="col">Why Candlepage needs it</th></tr></thead><tbody>
+<tr><td>All sites (<code>&lt;all_urls&gt;</code>)</td><td>To fetch and open a PDF from whatever site it is on, to notice PDFs inside a page, and to count PDF links for the number on the button.</td></tr>
+<tr><td><code>webNavigation</code></td><td>To notice that a tab is about to open a PDF and open the reader instead.</td></tr>
+<tr><td><code>tabs</code></td><td>To send that tab to the reader and show the number of PDFs for the tab you are in.</td></tr>
+<tr><td><code>scripting</code></td><td>To look for PDFs on the current page when you open the extension window.</td></tr>
+<tr><td><code>storage</code></td><td>To remember your settings. They can follow your Chrome account if sync is on.</td></tr>
+<tr><td><code>unlimitedStorage</code></td><td>To keep what you choose to save in your browser, like books in the library, without the usual size limit.</td></tr>
+<tr><td><code>alarms</code></td><td>To run short timed checks, such as trying again to send a report you agreed to.</td></tr>
+<tr><td>File access (off until you allow it)</td><td>To open PDFs that are on your computer.</td></tr>
+</tbody></table></div>
+
+<h2 id="sent">What can leave your computer, and when</h2>
+<ul>
+<li><strong>Your PDFs: no.</strong> The reader asks the site for the file, as the browser would, and draws it on your computer.</li>
+<li><strong>Problem reports: only if you agree.</strong> Off by default. They describe what failed, and include the site's name and the general shape of the address, with names and numbers replaced.</li>
+<li><strong>Usage counts: only if you agree.</strong> Off by default. Numbers such as how many PDFs were opened, never which ones.</li>
+<li><strong>A colour report: only when you press Send.</strong> You see any picture in it first.</li>
+<li><strong>The page that opens after you uninstall:</strong> nothing is sent unless you choose a reason and press Send.</li>
+</ul>
+<p>The full wording, with how long things are kept, is in the <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">privacy policy</a>. If this page and the policy ever differ, the policy is the one that counts.</p>
+
+<h2 id="less">How to give it less access</h2>
+<ol class="steps">
+<li>Right-click the Candlepage button and open <strong>This can read and change site data</strong> (the wording can vary).</li>
+<li>Choose to run it only when you click, or only on sites you pick.</li>
+<li>Open a PDF or two to see the effect. On a site you didn't allow, Candlepage may not be able to load the file, and the browser's own viewer will do.</li>
+</ol>
+<p>This is a browser setting that works for any extension, and it is a good habit.</p>
+
+<h2 id="check">Check it yourself</h2>
+<p>An extension's files are on your computer, so anyone can read them. Open the developer tools on the reader page, choose the Network tab and open a PDF: you will see the request for the PDF itself and no upload. The <a href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">store page</a> also lists the privacy practices that were declared to Google.</p>
+<p>Found a problem? Write to <a href="mailto:ben.meitav.work@gmail.com?subject=Candlepage%20security">ben.meitav.work@gmail.com</a>. I read every message.</p>
+
+<h2 id="faq">Questions</h2>
+<details><summary>Why does a PDF reader need access to all websites?</summary><p>Because PDFs are on all websites. Without it the extension couldn't open a PDF from a site you hadn't approved first. You can limit it to chosen sites in the browser.</p></details>
+<details><summary>Does Candlepage track me?</summary><p>No. It has no advertising or outside analytics. Anonymous usage counts exist but are off until you turn them on.</p></details>
+<details><summary>Is the source code public?</summary><p>No. The reader is built on the open-source PDF.js, and Candlepage's own code is not published as open source.</p></details>
+<p><a class="btn" href="https://chromewebstore.google.com/detail/candlepage-pdf-dark-mode/dppgdlndkhpjjljmjlllmpefibbihilb">Add Candlepage to Chrome, free</a> <a class="btn ghost" href="https://microsoftedge.microsoft.com/addons/detail/candlepage-pdf-dark-mode/gilnpopkghilmgpjdibdibhfooeoakip">Add to Microsoft Edge</a></p>
+
+<footer><a href="../">Candlepage home</a> · <a href="../docs/">Documentation</a> · <a href="../hebrew-pdf/">Hebrew PDFs</a> · <a href="../rtl-pdf/">Right-to-left PDFs</a> · <a href="../compare/">Comparison</a> · <a href="../articles/">Guides</a> · <a href="../pdf-dark-mode/">PDF dark mode</a> · <a href="../faq/">FAQ</a> · <a href="../watch/">Video</a> · <a href="../whats-new/">What's new</a> · <a href="https://mrsshh.github.io/pdf-dark-mode-privacy/privacy-policy.html">Privacy policy</a> · <a href="../he/permissions/" hreflang="he" lang="he">עברית</a></footer>
+</main></body></html>
